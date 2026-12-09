@@ -1,43 +1,34 @@
-91.235.23.75|443|400|706|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.76|443|301|424|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.74|443|302|419|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.14|443|302|430|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.78|443|200|1051|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.22|443|302|414|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.77|443|200|685|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.22.253|443|200|678|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.46|443|503|329|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.22.246|8443|200|739|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.97|443|400|704|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.103|443|301|330|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.101|443|404|344|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.102|443|200|332|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.154|443|302|512|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.146|443|302|392|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.151|443|200|688|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.150|443|200|348|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.152|443|403|332|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.156|443|404|342|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.147|443|301|490|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.157|443|200|341|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.153|443|200|424|h2|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.167|443|403|345|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.182|443|302|333|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.182|8443|302|332|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.158|443|200|333|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.181|443|307|338|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-91.235.23.180|443|302|334|http/1.1|1.0|0|cloudflare|Poland|AirCity Krzysztof Janukowicz
-69.166.117.13|443|503|123|h2|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.117.3|443|200|119|h2|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.117.90|443|200|182|http/1.1|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.117.237|443|200|290|http/1.1|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.117.250|443|200|158|h2|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.117.251|443|302|528|http/1.1|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.121.192|443|200|267|http/1.1|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.166.122.147|443|200|271|http/1.1|1.0|0|cloudflare|Canada|CIK Telecom INC
-69.71.71.1|443|403|267|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
-69.71.74.130|443|200|446|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
-69.71.79.62|443|200|418|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
-69.71.83.129|443|403|266|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
-69.71.73.127|443|403|265|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
-69.71.70.114|443|200|446|http/1.1|1.0|0|cloudflare|Canada|Keewaytinook Okimakanak
+46.31.79.157|443|502|279|h2|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.157|8443|400|412|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.157|2083|404|277|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.169|443|404|401|http/1.1|0.5|0|akamai|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.169|2053|404|270|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.169|2096|404|275|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.3|443|200|1424|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.4|443|200|1391|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.5|443|200|1612|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.6|443|200|1426|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.2|443|200|1412|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.83|443|301|542|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+46.31.79.227|443|302|276|http/1.1|1.0|0|cloudflare|Türkiye|Teknosos Bilisim Hizmetleri...
+77.246.225.190|443|200|347|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.228.34|8443|302|370|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.227.107|443|301|280|h2|1.0|0|cloudflare|Russia|Wiland
+77.246.227.109|443|301|485|h2|1.0|0|cloudflare|Russia|Wiland
+77.246.227.106|443|200|423|http/1.1|1.0|0|cloudflare|Russia|Wiland
+77.246.228.94|443|200|452|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.228.253|443|302|349|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.228.252|443|302|344|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.236.222|443|200|416|http/1.1|1.0|0|cloudflare|Russia|TrunkMobile JSC
+77.246.237.254|443|404|551|http/1.1|1.0|0|cloudflare|Russia|OMG - Omega...
+77.246.237.254|8443|200|343|http/1.1|1.0|0|cloudflare|Russia|OMG - Omega...
+77.246.237.243|443|302|585|http/1.1|1.0|0|cloudflare|Russia|OMG - Omega...
+91.234.12.22|443|302|346|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.14|443|200|367|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.62|443|200|407|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.82|443|301|442|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.66|443|200|408|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.54|443|302|493|http/1.1|0.5|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.116|443|302|282|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.58|443|200|253|http/1.1|1.0|0|cloudflare|Poland|PHU-GECKONET
+91.234.12.106|443|302|248|h2|1.0|0|cloudflare|Poland|PHU-GECKONET
