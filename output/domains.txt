@@ -1,9 +1,3 @@
-bugsplat.com
-cambiumnetworks.com
-cdn.jsdelivr.net
-itunes.apple.com
-openlayers.github.io
-play.google.com
-www.cambiumnetworks.com
-www.ubnt.com
+bas1-windsor12-65-92-102-55.dsl.bell.ca
+bras-base-oshwon9563w-grc-38-65-93-45-238.dsl.bell.ca
 www.w3.org
