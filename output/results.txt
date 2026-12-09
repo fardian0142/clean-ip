@@ -1,33 +1,7 @@
-46.16.97.191|443|200|612|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-46.16.99.85|443|200|1026|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-46.16.99.242|443|200|678|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-46.16.101.182|443|200|1354|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-46.16.102.62|443|200|1264|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-46.16.102.236|443|302|715|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-23.149.32.4|443|302|199|http/1.1|1.0|0|cloudflare|USA|Level 3 Comm.
-46.16.103.158|443|200|1135|http/1.1|1.0|0|cloudflare|Russia|JSC "VimpelCom"
-2.56.85.79|443|200|301|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.52|443|200|213|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.85.187|443|400|451|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.85.214|443|302|277|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.85.243|443|302|256|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.46|8443|302|282|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.30|443|200|211|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.123|443|302|266|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.146|443|400|464|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.145|443|400|408|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.166|443|302|256|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.165|8443|302|269|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.200|443|400|483|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.246|443|400|451|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.86.247|443|400|431|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.33|443|400|453|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.35|443|400|403|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.101|443|400|413|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.106|443|400|413|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.107|443|400|401|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.118|443|302|280|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.130|443|400|389|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.152|443|302|263|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.225|443|400|411|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
-2.56.87.210|443|302|261|http/1.1|1.0|0|cloudflare|UK|ICUK Computing Svc. Ltd.
+45.152.228.36|443|400|306|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.228.37|443|302|235|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.228.35|443|403|238|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.228.39|443|200|464|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.228.40|443|200|230|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.229.41|443|200|227|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
+45.152.229.37|443|403|224|h2|1.0|0|cloudflare|Germany|Internetmanufaktur Karlsruhe UG...
