@@ -4687,6 +4687,7 @@
 [IP: 5.101.75.74] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=347ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Enterprise Cloud] [ASN=AS48096 Enterprise Cloud Ltd.]
 [IP: 103.106.228.45] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=349ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=BrainStorm Network] [ASN=AS136258 BrainStorm Network, Inc]
 [IP: 93.179.126.165] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=360ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hong Kong] [Country=Hong Kong] [Provider=IT7 Networks] [ASN=25820]
+[IP: 195.155.120.148] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=369ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Beyoğlu] [Country=Turkey] [Provider=Superonline Iletisim Hizmetleri...] [ASN=AS34984 Superonline Iletisim Hizmetleri A.S.]
 [IP: 5.101.77.36] [PORT: 8443] [SCORE=16] [TCP=151ms] [TTFB=382ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=St Petersburg] [Country=Russia] [Provider=Enterprise Cloud] [ASN=AS48096 Enterprise Cloud Ltd.]
 [IP: 103.106.228.70] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=384ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=BrainStorm Network] [ASN=AS136258 BrainStorm Network, Inc]
 [IP: 46.31.77.60] [PORT: 443] [SCORE=16] [TCP=151ms] [TTFB=419ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=HOSTING DUNYAM BILISIM...] [ASN=212219]
@@ -9010,4 +9011,3 @@
 [IP: 5.61.239.22] [PORT: 443] [SCORE=14] [TCP=129ms] [TTFB=515ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=LLC VK] [ASN=AS47764 LLC VK]
 [IP: 80.253.246.45] [PORT: 443] [SCORE=14] [TCP=129ms] [TTFB=539ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=Hosting Dunyam Bilisim...] [ASN=212219]
 [IP: 80.253.246.64] [PORT: 8443] [SCORE=14] [TCP=129ms] [TTFB=575ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=HOSTING DUNYAM BILISIM...] [ASN=212219]
-[IP: 79.137.137.204] [PORT: 443] [SCORE=14] [TCP=130ms] [TTFB=301ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Onlanta] [ASN=56631]
