@@ -39,10 +39,10 @@ link.id
 lk.usma.ru
 lyceum96.ru
 mail.er-com.net
+mail.erlang.ru
 mail.kabexgroup.ru
 mail.schule-schloss.de
 mail.sco.ru
-mail.uisi.ru
 mail.urtisi.ru
 mail.youngschwinndesign.de
 monitor.run
