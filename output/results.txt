@@ -1,71 +1,30 @@
-46.20.186.11|443|302|638|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.186.89|443|302|616|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.186.117|443|302|600|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.186.131|443|302|593|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.187.131|443|404|355|h2|1.0|0|cloudflare|Russia|MTS PJSC
-46.20.187.148|443|302|862|http/1.1|1.0|0|cloudflare|Russia|MTS PJSC
-46.20.188.73|443|403|371|http/1.1|1.0|0|cloudflare|Russia|MTS Vladimir broadband...
-46.20.189.21|443|200|353|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.189.233|443|200|498|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.189.252|443|200|418|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.191.170|443|404|363|h2|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.191.170|8443|200|401|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-46.20.191.177|443|403|376|http/1.1|1.0|0|cloudflare|Russia|CJSC-ZHANR
-88.218.96.40|443|302|319|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.96.40|8443|403|259|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.96.53|443|200|359|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.12|443|421|377|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.12|8443|421|368|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.4|443|421|406|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.15|443|421|384|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.29|443|421|379|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-88.218.97.63|443|421|366|http/1.1|1.0|0|cloudflare|France|Flex Network Sarl
-91.196.212.57|443|302|353|h2|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.50|8443|404|305|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.55|443|200|366|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.194|443|403|271|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.195|443|403|295|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.196|443|403|291|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.197|443|200|458|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.198|443|200|286|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.199|443|200|629|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.200|443|403|280|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.202|443|301|288|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.201|443|403|276|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.204|443|403|270|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.203|443|403|283|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.205|443|200|261|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.206|443|301|258|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.207|443|403|262|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.209|443|403|254|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.208|443|403|276|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.210|443|301|265|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.212|443|403|287|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.211|443|301|704|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.213|443|403|290|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.214|443|403|280|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.215|443|403|283|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.216|443|200|273|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.217|443|200|252|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.218|443|403|253|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.219|443|403|290|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.220|443|200|285|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.212.221|443|403|278|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.213.22|443|200|585|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.213.8|443|200|271|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.213.28|443|200|283|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.49|443|301|327|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.74|443|421|381|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.81|443|200|253|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.95|443|200|568|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.100|443|200|255|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.107|443|200|581|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.106|443|200|596|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.99|8443|200|284|h2|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-91.196.214.252|443|200|250|http/1.1|1.0|0|cloudflare|Poland|TELNET Sp. z o.o.
-31.41.176.3|443|400|522|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
-31.41.176.5|443|400|526|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
-31.41.176.15|443|403|276|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
-31.41.176.19|443|403|341|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
-31.41.176.22|443|200|349|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
-31.41.176.42|443|200|283|http/1.1|1.0|0|cloudflare|Poland|S.U.O.T.S. "TEOSAT"
+78.111.13.100|443|200|441|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.13.72|443|502|497|h2|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.15.116|443|403|447|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.15.116|8443|403|824|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.15.115|443|200|441|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.15.114|443|403|650|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+78.111.15.117|443|403|458|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
+60.240.1.50|443|301|414|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+60.240.1.52|443|301|412|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+60.240.1.148|443|404|614|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+60.240.1.147|443|301|839|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+60.240.1.51|8443|302|406|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+91.213.64.202|443|302|426|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.211|443|301|850|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.6|443|200|300|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.7|443|404|509|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.20|443|403|202|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.135|8443|400|320|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+91.213.64.212|443|302|421|http/1.1|1.0|0|cloudflare|Poland|TRECOM Spolka z...
+46.243.74.20|443|200|187|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.74.131|443|200|191|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.74.132|443|404|210|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.74.133|443|200|195|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.75.2|443|200|191|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.75.132|443|200|185|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.75.131|443|200|283|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.75.111|443|200|190|h2|1.0|0|cloudflare|Germany|Secuconnect KG
+46.243.75.200|8443|200|297|http/1.1|1.0|0|cloudflare|Germany|Secuconnect KG
+5.182.64.111|443|200|398|h2|1.0|0|cloudflare|Russia|GK INTERLOGICA LLC
+46.243.75.230|443|301|186|h2|1.0|0|cloudflare|Germany|Secuconnect KG
