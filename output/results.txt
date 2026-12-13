@@ -1,36 +1,27 @@
-178.173.218.23|443|302|819|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.211.151|443|302|874|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.215.87|443|302|796|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.211.94|443|302|1066|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.217.136|443|302|685|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.199.114|443|302|812|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.218.203|443|302|880|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.218.10|443|302|760|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.192.94|443|302|770|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-178.173.218.63|443|302|825|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
-23.137.140.11|443|200|147|h2|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.8|443|200|110|http/1.1|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.52|80|302|118|http|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.52|443|200|182|http/1.1|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.53|80|200|141|http|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.53|443|200|247|http/1.1|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.56|80|200|135|http|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.56|443|200|189|http/1.1|1.0|0|cloudflare|USA|IPM Computers LLC
-23.137.140.4|443|301|108|h2|1.0|0|cloudflare|USA|IPM Computers LLC
-79.83.81.86|443|302|321|http/1.1|1.0|0|cloudflare|France|Societe Francaise Du...
-14.201.90.102|443|403|680|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.90.114|443|404|737|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.90.154|443|200|784|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.91.54|443|302|734|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.91.46|443|403|646|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.91.170|443|302|400|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.91.242|443|200|405|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.201.91.254|443|403|647|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.202.248.68|443|404|1048|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.202.248.71|443|404|697|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.202.248.70|443|404|710|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.202.249.230|443|404|652|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-95.175.153.5|443|200|256|h2|1.0|0|cloudflare|France|Exaion SASU
-95.175.153.37|8443|200|244|http/1.1|1.0|0|cloudflare|France|Exaion SASU
-95.175.153.82|8443|200|243|http/1.1|1.0|0|cloudflare|France|Exaion SASU
-95.175.153.103|8443|200|241|http/1.1|1.0|0|cloudflare|France|Exaion SASU
+178.173.218.23|443|302|690|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.211.151|443|302|993|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.215.87|443|302|682|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.211.94|443|302|605|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.217.136|443|302|698|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.199.114|443|302|579|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.218.203|443|302|693|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.218.10|443|302|646|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.192.94|443|302|779|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+178.173.218.63|443|302|578|http/1.1|1.0|0|cloudflare|Iran|Shiraz Hamyar Co
+79.83.81.86|443|302|254|http/1.1|1.0|0|cloudflare|France|Societe Francaise Du...
+14.201.90.102|443|403|791|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.90.114|443|404|890|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.90.154|443|200|887|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.91.54|443|302|883|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.91.46|443|403|782|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.91.170|443|302|480|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.91.242|443|200|460|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.201.91.254|443|403|774|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.248.68|443|404|1179|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.248.71|443|404|869|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.248.70|443|404|869|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.249.230|443|404|814|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+95.175.153.5|443|200|190|h2|1.0|0|cloudflare|France|Exaion SASU
+95.175.153.37|8443|200|181|http/1.1|1.0|0|cloudflare|France|Exaion SASU
+95.175.153.82|8443|200|185|http/1.1|1.0|0|cloudflare|France|Exaion SASU
+95.175.153.103|8443|200|184|http/1.1|1.0|0|cloudflare|France|Exaion SASU
