@@ -4862,6 +4862,7 @@
 [IP: 185.7.81.99] [PORT: 443] [SCORE=16] [TCP=88ms] [TTFB=281ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Naaldwijk] [Country=Netherlands] [Provider=WINITY] [ASN=AS49981 WorldStream B.V.]
 [IP: 79.139.8.170] [PORT: 8443] [SCORE=16] [TCP=88ms] [TTFB=283ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=China Telecom Global Ltd.] [ASN=AS23764 CTGNet]
 [IP: 45.14.225.216] [PORT: 2083] [SCORE=16] [TCP=88ms] [TTFB=283ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=cloudflare.com] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=SpectraIP B.V.] [ASN=62068]
+[IP: 104.192.122.234] [PORT: 8443] [SCORE=16] [TCP=88ms] [TTFB=286ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Sainte-Catherine] [Country=Canada] [Provider=Mektel] [ASN=AS395071 MEKTEL INC]
 [IP: 185.7.81.97] [PORT: 443] [SCORE=16] [TCP=88ms] [TTFB=290ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Gemeente Westland] [Country=Netherlands] [Provider=WorldStream B.V.] [ASN=49981]
 [IP: 65.181.113.80] [PORT: 443] [SCORE=16] [TCP=88ms] [TTFB=291ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany] [Provider=WHG Hosting Svc.] [ASN=209341]
 [IP: 46.244.99.28] [PORT: 443] [SCORE=16] [TCP=88ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Dronten] [Country=Netherlands] [Provider=Dedifix BV] [ASN=211043]
@@ -9127,4 +9128,3 @@
 [IP: 31.129.57.23] [PORT: 443] [SCORE=16] [TCP=149ms] [TTFB=377ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Saint Petersburg] [Country=Russia] [Provider=JSC Selectel] [ASN=49505]
 [IP: 79.132.128.248] [PORT: 443] [SCORE=16] [TCP=149ms] [TTFB=378ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=cloudflare.com] [SNI=cloudflare.com] [City=Rotterdam] [Country=Netherlands] [Provider=servinga GmbH] [ASN=58329]
 [IP: 62.76.102.52] [PORT: 443] [SCORE=16] [TCP=149ms] [TTFB=381ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Start LLC] [ASN=AS61400 Start2 LLC]
-[IP: 5.200.17.137] [PORT: 443] [SCORE=16] [TCP=149ms] [TTFB=388ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=.] [SNI=cloudflare.com] [City=Rotterdam] [Country=Netherlands] [Provider=i3D.net B.V] [ASN=AS49544 i3D.net B.V]
