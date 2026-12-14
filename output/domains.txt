@@ -1,4 +1,5 @@
-31-28-58-172.clients.tlt.100megabit.ru
-fedoraproject.org
-nginx.net
-www.w3.org
+fonts.googleapis.com
+fonts.gstatic.com
+nginx.com
+nginx.org
+this.media
