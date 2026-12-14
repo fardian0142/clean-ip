@@ -1,9 +1,8 @@
-60.240.145.140|443|404|695|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.133|8443|302|697|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.66|443|200|407|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.41|443|200|376|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.132|443|404|686|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.131|443|404|692|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.135|443|200|348|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.240.145.141|443|404|688|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-62.41.106.22|443|301|706|http/1.1|1.0|0|cloudflare|Netherlands|KPN B.V
+60.240.145.140|443|404|760|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.133|8443|302|755|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.66|443|200|762|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.41|443|200|404|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.132|443|404|754|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.135|443|200|377|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+60.240.145.141|443|404|957|http/1.1|0.5|0|cloudflare|Australia|TPG Net Pty
+62.41.106.22|443|301|522|http/1.1|1.0|0|cloudflare|Netherlands|KPN B.V
