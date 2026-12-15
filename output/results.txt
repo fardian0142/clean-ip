@@ -1,62 +1,59 @@
-31.223.6.157|443|200|553|http/1.1|1.0|0|akamai|Türkiye|TurkNet Iletisim Hizmetleri
-31.223.37.24|443|200|360|h2|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri
-31.223.18.25|443|200|370|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri
-31.223.35.53|443|200|513|http/1.1|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri...
-31.223.69.222|443|404|521|h2|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri
-31.223.18.218|443|200|522|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri
-31.223.123.182|8443|200|711|http/1.1|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri
-31.223.123.211|443|302|401|http/1.1|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri
-31.223.68.198|443|404|702|http/1.1|1.0|0|cloudflare|Türkiye|TurkNet Iletisim Hizmetleri
-46.34.136.78|443|302|363|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.76|443|302|366|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.123|443|200|380|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.98|443|200|577|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.115|443|200|412|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.74|443|403|594|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.124|443|200|473|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.118|80|301|382|http|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.118|443|200|747|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.114|443|200|359|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.121|443|503|395|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.116|443|404|835|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.70|443|403|593|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.18|8443|200|684|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.136.178|443|302|962|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.137.178|443|200|863|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.137.34|8443|200|682|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.149|443|403|368|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.149|8080|400|371|http|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.146|443|403|370|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.146|8080|400|372|http|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.126|443|503|550|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.155|443|200|364|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.156|443|200|379|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.218|80|400|376|http|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.218|443|200|366|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.138.154|443|200|385|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.7|443|404|469|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.98|443|200|752|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.109|443|200|355|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.109|8443|200|379|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.140.110|8443|200|358|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.90|443|200|717|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.5|443|200|384|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.139.170|443|200|748|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.102|443|200|355|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.140.102|8443|200|445|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.106|443|200|361|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.140.107|443|400|829|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.140.94|443|200|683|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.141.158|443|200|611|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.140.170|443|302|351|h2|1.0|0|cloudflare|Russia|OBIT
-46.34.140.163|443|502|1582|http/1.1|0.5|0|cloudflare|Russia|OBIT
-46.34.140.164|443|302|367|h2|1.0|0|cloudflare|Russia|OBIT
-46.34.142.42|443|200|429|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.142.146|443|200|831|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.142.202|443|200|595|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.142.62|443|200|458|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.142.98|443|200|619|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.142.154|443|404|494|h2|1.0|0|cloudflare|Russia|OBIT
-46.34.142.229|443|302|447|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.142.230|443|302|716|http/1.1|1.0|0|cloudflare|Russia|OBIT
-46.34.143.58|443|200|574|h2|1.0|0|cloudflare|Russia|OBIT
+91.223.64.15|443|200|366|http/1.1|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.15|8080|400|351|http|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.25|443|200|455|h2|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.32|443|200|354|h2|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.100|443|200|368|http/1.1|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.101|443|200|361|http/1.1|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.139|443|302|699|http/1.1|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.156|443|200|641|http/1.1|1.0|0|cloudflare|Poland|SL-NET sp. j
+91.223.64.234|80|403|339|http|1.0|0|cloudflare|Poland|SL-NET sp. j
+5.252.220.106|443|302|431|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.220.104|443|302|796|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.220.105|443|302|800|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.222.7|443|200|1145|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.222.6|443|200|1114|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.222.17|443|200|560|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.222.10|443|302|868|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+5.252.222.235|443|403|567|http/1.1|1.0|0|cloudflare|UK|Exponential-E
+78.111.98.60|443|303|473|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.60|8443|303|407|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.53|443|303|450|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.53|8443|303|436|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.54|443|303|964|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.54|8443|303|459|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.51|443|303|423|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.51|8443|303|456|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.5|443|200|690|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.7|443|200|1196|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.10|443|200|581|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.8|443|503|986|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.13|443|200|689|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.11|443|202|406|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.34|443|404|776|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.44|443|404|827|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.35|443|404|795|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.38|443|404|840|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.36|443|404|822|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.84|443|200|863|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.86|443|301|421|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.87|443|200|827|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.88|443|303|408|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.92|443|303|412|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.90|443|403|423|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.85|443|200|831|h2|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.76|443|302|609|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.230|443|301|437|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.230|2096|200|1076|http/1.1|0.5|0|cloudflare|Turkey|Fibersunucu
+78.111.98.231|443|200|607|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.231|2096|200|1032|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.77|443|202|415|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.234|443|200|380|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.234|2096|200|1057|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.235|443|200|414|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.235|2096|200|1072|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.236|443|200|383|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.236|2096|200|1052|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.237|443|302|419|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.237|2096|200|1054|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.238|443|200|416|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
+78.111.98.238|2096|200|1054|http/1.1|1.0|0|cloudflare|Turkey|Fibersunucu
