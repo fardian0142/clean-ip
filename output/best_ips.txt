@@ -2753,6 +2753,7 @@
 [IP: 80.112.110.137] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=230ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=De Rijp] [Country=Netherlands] [Provider=Vodafone Ziggo] [ASN=AS33915 Vodafone Libertel B.V.]
 [IP: 45.139.78.128] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=249ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=JSC TIMEWEB] [ASN=9123]
 [IP: 45.140.201.183] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=258ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
+[IP: 45.154.240.115] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Neuilly-sur-Seine] [Country=France] [Provider=SAFEO] [ASN=AS15830 Equinix (EMEA) Acquisition Enterprises B.V.]
 [IP: 13.50.27.17] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=274ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Stockholm] [Country=Sweden] [Provider=Amazon.com] [ASN=16509]
 [IP: 13.50.18.227] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=275ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Stockholm] [Country=Sweden] [Provider=Amazon Technologies] [ASN=AS16509 Amazon.com, Inc.]
 [IP: 45.140.202.49] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
@@ -9232,4 +9233,3 @@
 [IP: 119.12.22.157] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Katowice] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=AS31242 P4 Sp. z o.o.]
 [IP: 119.12.23.144] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=31242]
 [IP: 119.12.23.33] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=295ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=31242]
-[IP: 119.12.23.182] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=295ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=31242]
