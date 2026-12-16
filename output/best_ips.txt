@@ -142,6 +142,7 @@
 [IP: 23.149.176.53] [PORT: 443] [SCORE=20] [TCP=26ms] [TTFB=140ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Brampton] [Country=Canada] [Provider=GET RACKED] [ASN=AS32018 GET RACKED]
 [IP: 98.143.96.242] [PORT: 443] [SCORE=20] [TCP=27ms] [TTFB=47ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Kitchener] [Country=Canada] [Provider=Fibernetics Corp.] [ASN=AS36493 FIBERNETICS CORPORATION]
 [IP: 66.49.215.173] [PORT: 443] [SCORE=20] [TCP=27ms] [TTFB=117ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Distributel Comm. Ltd.] [ASN=AS11814 Distributel Communications Limited]
+[IP: 23.164.96.251] [PORT: 443] [SCORE=20] [TCP=28ms] [TTFB=29ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Brampton] [Country=Canada] [Provider=Oncore Cloud Svc.] [ASN=AS19382 Oncore Cloud Services]
 [IP: 64.68.206.190] [PORT: 443] [SCORE=20] [TCP=28ms] [TTFB=43ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=easyDNS Technologies] [ASN=16686]
 [IP: 20.161.244.11] [PORT: 443] [SCORE=20] [TCP=28ms] [TTFB=106ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Chase City] [Country=USA] [Provider=Microsoft Corp.] [ASN=8075]
 [IP: 20.161.117.242] [PORT: 443] [SCORE=20] [TCP=28ms] [TTFB=113ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Chase City] [Country=USA] [Provider=Microsoft Corp.] [ASN=8075]
@@ -9232,4 +9233,3 @@
 [IP: 45.129.181.115] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Nuremberg] [Country=Germany] [Provider=netcup GmbH] [ASN=197540]
 [IP: 119.12.22.157] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Katowice] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=AS31242 P4 Sp. z o.o.]
 [IP: 119.12.23.144] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=294ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=31242]
-[IP: 119.12.23.33] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=295ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=P4 Sp. z o.o.] [ASN=31242]
