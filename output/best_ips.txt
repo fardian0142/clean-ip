@@ -6993,6 +6993,7 @@
 [IP: 45.159.175.118] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=305ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Newton] [Country=USA] [Provider=SERVERSPACE] [ASN=AS208951 ITGLOBAL.COM]
 [IP: 46.18.102.252] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=368ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Vannes] [Country=France] [Provider=Netensia SARL] [ASN=AS35665 Netensia SARL]
 [IP: 37.46.150.78] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=369ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Mansfield] [Country=UK] [Provider=VeloxServ Comm.] [ASN=3170]
+[IP: 85.236.147.83] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=377ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Crewe] [Country=UK] [Provider=X2 Comm.] [ASN=AS16353 Merula Limited]
 [IP: 37.220.104.220] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=379ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Reading] [Country=UK] [Provider=Iomart Managed Svc. Ltd.] [ASN=AS47264 Iomart Managed Services Limited]
 [IP: 46.18.102.254] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=380ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Vannes] [Country=France] [Provider=Netensia SARL] [ASN=AS35665 Netensia SARL]
 [IP: 37.46.150.73] [PORT: 443] [SCORE=16] [TCP=84ms] [TTFB=389ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Mansfield] [Country=UK] [Provider=VeloxServ Comm.] [ASN=3170]
@@ -9219,4 +9220,3 @@
 [IP: 80.84.164.33] [PORT: 443] [SCORE=16] [TCP=109ms] [TTFB=358ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=NVIDIA-NGN] [ASN=AS50889 NVIDIA Ltd]
 [IP: 86.105.247.157] [PORT: 443] [SCORE=16] [TCP=109ms] [TTFB=365ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Signet B.V.] [ASN=20857]
 [IP: 91.209.174.8] [PORT: 443] [SCORE=16] [TCP=109ms] [TTFB=365ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Choisy-le-Roi] [Country=France] [Provider=Ophos System Sarl] [ASN=AS48490 OPHOS SYSTEM SARL]
-[IP: 83.118.213.45] [PORT: 443] [SCORE=16] [TCP=109ms] [TTFB=365ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Champs-sur-Marne] [Country=France] [Provider=CELESTE Network # 8] [ASN=AS34177 Celeste SAS]
