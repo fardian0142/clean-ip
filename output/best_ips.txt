@@ -1537,6 +1537,7 @@
 [IP: 23.150.4.89] [PORT: 443] [SCORE=18] [TCP=48ms] [TTFB=140ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=WawaCloud] [ASN=402799]
 [IP: 65.181.112.65] [PORT: 8443] [SCORE=18] [TCP=48ms] [TTFB=144ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Dallas] [Country=USA] [Provider=WHG Hosting Svc.] [ASN=AS36454 WHG Hosting Services Ltd]
 [IP: 64.203.75.3] [PORT: 443] [SCORE=18] [TCP=48ms] [TTFB=145ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Regina] [Country=Canada] [Provider=KSP Tech] [ASN=AS1043 KSP Technology]
+[IP: 46.18.80.141] [PORT: 443] [SCORE=18] [TCP=48ms] [TTFB=146ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Edina] [Country=USA] [Provider=Options Tech] [ASN=AS29457 Options Technology Ltd]
 [IP: 24.37.3.26] [PORT: 443] [SCORE=18] [TCP=48ms] [TTFB=202ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Montreal] [Country=Canada] [Provider=Le Groupe Videotron Ltee] [ASN=AS5769 Videotron Ltee]
 [IP: 77.93.155.100] [PORT: 443] [SCORE=18] [TCP=48ms] [TTFB=220ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Kansas City] [Country=USA] [Provider=Database Mart LLC] [ASN=AS401479 Database Mart LLC]
 [IP: 23.140.96.18] [PORT: 443] [SCORE=18] [TCP=49ms] [TTFB=121ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Coeur d'Alene] [Country=USA] [Provider=IonSwitch NW, LLC] [ASN=AS964 IonSwitch NW, LLC]
@@ -9243,4 +9244,3 @@
 [IP: 37.120.161.54] [PORT: 443] [SCORE=16] [TCP=98ms] [TTFB=477ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Nuremberg] [Country=Germany] [Provider=netcup GmbH] [ASN=197540]
 [IP: 94.125.164.130] [PORT: 443] [SCORE=16] [TCP=98ms] [TTFB=488ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Reims] [Country=France] [Provider=Ikoula Net SAS] [ASN=21409]
 [IP: 91.212.183.86] [PORT: 443] [SCORE=16] [TCP=99ms] [TTFB=227ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Haarlem] [Country=Netherlands] [Provider=onecentral B.V.] [ASN=AS49250 onecentral B.V.]
-[IP: 46.243.197.154] [PORT: 443] [SCORE=16] [TCP=99ms] [TTFB=231ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Enter] [Country=Netherlands] [Provider=Weserve B.V.] [ASN=AS208864 Weserve B.V.]
