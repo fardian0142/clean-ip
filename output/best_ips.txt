@@ -5317,6 +5317,7 @@
 [IP: 212.174.115.231] [PORT: 443] [SCORE=18] [TCP=210ms] [TTFB=285ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Türkiye] [Provider=Turk Telekomunikasyon Anonim...] [ASN=AS9121 Turk Telekomunikasyon Anonim Sirketi]
 [IP: 45.140.202.205] [PORT: 443] [SCORE=18] [TCP=210ms] [TTFB=290ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 37.123.198.60] [PORT: 443] [SCORE=18] [TCP=214ms] [TTFB=300ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hong Kong] [Country=Hong Kong] [Provider=Kirino LLC] [ASN=41378]
+[IP: 46.182.24.244] [PORT: 2096] [SCORE=18] [TCP=221ms] [TTFB=274ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Saint Petersburg] [Country=Russia] [Provider=JSC Selectel] [ASN=49505]
 [IP: 5.101.70.241] [PORT: 443] [SCORE=18] [TCP=230ms] [TTFB=264ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=EdgeCenter LLC] [ASN=AS210756 EdgeCenter LLC]
 [IP: 5.101.70.240] [PORT: 443] [SCORE=18] [TCP=232ms] [TTFB=240ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=EdgeCenter LLC] [ASN=AS210756 EdgeCenter LLC]
 [IP: 5.101.70.232] [PORT: 443] [SCORE=18] [TCP=233ms] [TTFB=237ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=EdgeCenter LLC] [ASN=AS210756 EdgeCenter LLC]
@@ -9357,4 +9358,3 @@
 [IP: 23.148.92.193] [PORT: 443] [SCORE=16] [TCP=61ms] [TTFB=285ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Denver] [Country=USA] [Provider=Cogent Comm., LLC] [ASN=174]
 [IP: 64.147.242.57] [PORT: 443] [SCORE=16] [TCP=61ms] [TTFB=286ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Markham] [Country=Canada] [Provider=TELUS Comm.] [ASN=AS852 TELUS Communications Inc.]
 [IP: 89.208.241.41] [PORT: 443] [SCORE=16] [TCP=61ms] [TTFB=287ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=25820]
-[IP: 89.208.244.61] [PORT: 443] [SCORE=16] [TCP=61ms] [TTFB=287ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=25820]
