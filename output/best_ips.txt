@@ -9339,3 +9339,4 @@
 [IP: 78.142.211.88] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=413ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izmir] [Country=Türkiye] [Provider=Veridyen Bilisim Teknolojileri...] [ASN=AS209853 Veridyen Bilisim Teknolojileri Sanayi ve Ticaret Limited Sirketi]
 [IP: 78.142.209.73] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=414ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izmir] [Country=Turkey] [Provider=Veridyen Bilisim Teknolojileri...] [ASN=209853]
 [IP: 78.142.209.100] [PORT: 443] [SCORE=16] [TCP=120ms] [TTFB=417ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izmir] [Country=Turkey] [Provider=Veridyen Bilisim Teknolojileri...] [ASN=209853]
+[IP: 78.143.205.97] [PORT: 443] [SCORE=16] [TCP=128ms] [TTFB=357ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rugby] [Country=UK] [Provider=Gigaclear Ltd.] [ASN=56329]
