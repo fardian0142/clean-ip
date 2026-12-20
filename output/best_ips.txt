@@ -5869,6 +5869,7 @@
 [IP: 45.143.139.114] [PORT: 443] [SCORE=18] [TCP=236ms] [TTFB=256ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Garant-Park-Internet LLC] [ASN=47196]
 [IP: 45.143.139.187] [PORT: 443] [SCORE=18] [TCP=236ms] [TTFB=261ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Garant-Park-Internet LLC] [ASN=47196]
 [IP: 5.101.70.231] [PORT: 443] [SCORE=18] [TCP=238ms] [TTFB=246ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=EdgeCenter LLC] [ASN=AS210756 EdgeCenter LLC]
+[IP: 79.134.221.54] [PORT: 443] [SCORE=18] [TCP=238ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=St Petersburg] [Country=Russia] [Provider=Obit-Telecommunications] [ASN=AS8492 "OBIT" Ltd.]
 [IP: 5.101.70.230] [PORT: 443] [SCORE=18] [TCP=243ms] [TTFB=271ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=EdgeCenter LLC] [ASN=AS210756 EdgeCenter LLC]
 [IP: 31.186.103.76] [PORT: 443] [SCORE=18] [TCP=243ms] [TTFB=299ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=JSC Selectel] [ASN=AS50340 JSC Selectel]
 [IP: 78.159.251.142] [PORT: 443] [SCORE=18] [TCP=247ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=CDNvideo LLC] [ASN=57363]
@@ -9331,4 +9332,3 @@
 [IP: 23.90.82.73] [PORT: 443] [SCORE=16] [TCP=59ms] [TTFB=230ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=OrionVM] [ASN=62685]
 [IP: 23.90.80.209] [PORT: 443] [SCORE=16] [TCP=59ms] [TTFB=231ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=OrionVM] [ASN=62685]
 [IP: 23.90.82.235] [PORT: 443] [SCORE=16] [TCP=59ms] [TTFB=232ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=OrionVM] [ASN=62685]
-[IP: 23.90.82.94] [PORT: 443] [SCORE=16] [TCP=59ms] [TTFB=233ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Ashburn] [Country=USA] [Provider=OrionVM] [ASN=AS62685 OrionVM Inc]
