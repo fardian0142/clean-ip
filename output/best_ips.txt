@@ -2536,6 +2536,7 @@
 [IP: 148.72.144.98] [PORT: 443] [SCORE=18] [TCP=54ms] [TTFB=245ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=St. Louis] [Country=USA] [Provider=velia.net] [ASN=30083]
 [IP: 65.98.5.51] [PORT: 443] [SCORE=18] [TCP=54ms] [TTFB=272ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Dallas] [Country=USA] [Provider=WHG Hosting Svc.] [ASN=36454]
 [IP: 148.72.144.67] [PORT: 443] [SCORE=18] [TCP=54ms] [TTFB=278ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=St. Louis] [Country=USA] [Provider=velia.net] [ASN=30083]
+[IP: 23.149.160.6] [PORT: 8080] [SCORE=18] [TCP=55ms] [TTFB=5ms] [PROTO=http] [REL=1.0] [CDN=cloudflare] [TYPE=HTTP] [SNI=cloudflare.com] [City=Phoenix] [Country=USA] [Provider=BAM Broadband Opco, LLC] [ASN=20303]
 [IP: 5.253.87.205] [PORT: 2053] [SCORE=18] [TCP=55ms] [TTFB=102ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=Cheuk Wang Wu...] [ASN=215081]
 [IP: 5.253.87.34] [PORT: 2053] [SCORE=18] [TCP=55ms] [TTFB=103ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=Cheuk Wang Wu...] [ASN=AS215081 Cheuk Wang Wu trading as Zesty Technologies]
 [IP: 5.253.87.23] [PORT: 2053] [SCORE=18] [TCP=55ms] [TTFB=104ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=Cheuk Wang Wu...] [ASN=215081]
@@ -9339,4 +9340,3 @@
 [IP: 23.29.118.161] [PORT: 443] [SCORE=16] [TCP=45ms] [TTFB=328ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=New York] [Country=USA] [Provider=Primary] [ASN=AS29802 HIVELOCITY, Inc.]
 [IP: 82.197.201.99] [PORT: 443] [SCORE=16] [TCP=46ms] [TTFB=201ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Panama City] [Country=Panama] [Provider=GSL Networks Pty LTD] [ASN=AS137409 GSL Networks Pty LTD]
 [IP: 45.10.23.10] [PORT: 443] [SCORE=16] [TCP=46ms] [TTFB=202ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Boston] [Country=USA] [Provider=Charles River Operation] [ASN=64249]
-[IP: 97.107.183.101] [PORT: 443] [SCORE=16] [TCP=46ms] [TTFB=214ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Burnaby] [Country=Canada] [Provider=Beanfield Technologies] [ASN=AS6391 Beanfield Technologies Inc.]
