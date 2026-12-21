@@ -1,190 +1,28 @@
-43.207.239.61|443|403|342|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.202.17.208|443|200|464|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.205.121.145|443|404|408|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.207.245.119|8443|200|333|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.201.47.96|443|502|374|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.22.221|443|503|378|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.68.227|443|404|377|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.36.209|443|307|391|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.204.106.152|443|404|504|h2|1.0|0|cloudflare|India|Amazon.com
-43.204.106.152|8443|404|394|h2|1.0|0|cloudflare|India|Amazon.com
-43.205.202.186|443|403|519|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.204.0.226|443|404|809|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.206.215.168|443|307|332|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.46.197|443|403|331|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.202.80.143|443|403|490|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.218.75|443|503|471|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.36.65|443|400|370|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.94.121|443|200|391|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.112.123|443|200|377|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.242.185|443|200|371|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.162.20|443|400|759|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.79.202|443|307|849|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.206.70.103|443|200|349|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.201.184.216|443|404|396|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.205.169.136|443|404|621|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.204.57.209|443|200|431|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.204.177.18|443|200|520|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.46.185|443|200|506|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.222.10|443|404|492|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.15.218|443|401|507|h2|1.0|0|cloudflare|India|Amazon.com
-43.204.31.113|443|404|405|h2|1.0|0|cloudflare|India|Amazon.com
-43.206.80.113|443|503|412|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.200.21.69|443|404|394|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.186.152|443|404|482|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.196.88|443|404|379|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.207.15.29|443|301|358|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.206.107.40|443|404|356|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.203.39.238|443|200|472|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.28.178|443|301|468|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.205.3.179|443|404|406|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.61.140|443|301|407|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.75.89|443|503|494|h2|1.0|0|cloudflare|India|Amazon.com
-43.202.169.81|443|404|485|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.18.156|443|404|390|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.24.61|443|404|465|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.120.164|443|502|469|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.188.103|443|200|473|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.207.28.243|443|403|411|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.201.126.50|443|403|370|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.126.50|8443|403|376|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.79.110|443|200|776|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.207.248.21|443|404|328|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.206.164.177|443|404|359|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.207.245.92|443|503|429|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.4.205|80|301|281|http|1.0|0|cloudflare|Japan|Amazon.com
-43.206.4.205|443|404|440|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.201.158.183|443|200|465|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.125.178|443|200|660|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.106.67|443|200|743|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.109.55|443|200|387|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.130.136|443|200|382|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.209.250|443|403|395|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.101.49|443|403|473|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.128.35|443|404|375|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.108.8|443|403|474|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.122.114|443|401|377|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.203.37.43|443|200|481|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.204.6|443|403|488|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.117.167|443|404|373|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.205.220.241|443|200|744|h2|1.0|0|cloudflare|India|Amazon.com
-43.204.89.209|443|200|417|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.204.209.172|443|503|608|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.180.126|443|403|415|h2|1.0|0|cloudflare|India|Amazon.com
-43.204.128.91|443|403|516|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.206.88.149|443|503|410|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.169.239|443|403|427|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.201.198.57|443|403|378|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.58.32|443|401|381|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.74.123|443|404|380|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.205.31.204|443|401|409|h2|1.0|0|cloudflare|India|Amazon.com
-43.202.227.196|443|403|482|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.206.209.71|443|200|328|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.9.73|443|200|624|h2|1.0|0|cloudflare|Japan|Amazon.com
-43.200.29.160|443|404|379|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.202.115.116|443|404|380|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.165.111|443|302|377|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.89.238|443|200|746|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.237.164|443|200|469|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.206.80.174|443|202|324|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.204.17.207|443|404|503|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.203.72.162|443|404|610|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.204.42.16|443|301|399|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.206.172.26|443|403|366|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.204.210.45|443|401|406|h2|1.0|0|cloudflare|India|Amazon.com
-43.204.84.157|443|404|504|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.202.242.195|443|403|388|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.206.69.90|443|403|398|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.190.228|443|404|397|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.206.182.92|443|200|404|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.202.168.255|443|200|570|http/1.1|1.0|0|cloudflare|South Korea|Amazon.com
-43.200.39.32|443|404|376|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.201.163.43|443|403|384|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.204.229.156|443|404|404|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.204.47.178|443|200|406|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.206.112.121|443|404|316|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.207.105.23|443|404|315|http/1.1|1.0|0|cloudflare|Japan|Amazon.com
-43.203.90.179|443|401|371|h2|1.0|0|cloudflare|South Korea|Amazon.com
-43.204.155.114|443|302|405|http/1.1|1.0|0|cloudflare|India|Amazon.com
-43.205.21.164|443|401|493|h2|1.0|0|cloudflare|India|Amazon.com
-43.205.70.141|443|401|494|http/1.1|1.0|0|cloudflare|India|Amazon.com
-45.12.219.16|8443|301|199|http/1.1|1.0|0|cloudflare|Germany|Ntens LTD
-45.12.219.18|8443|301|227|http/1.1|1.0|0|cloudflare|Germany|Ntens LTD
-45.12.219.168|443|200|207|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.168|8443|404|179|h2|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.170|443|200|190|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.170|8443|404|192|h2|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.46|443|301|194|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.43|443|301|220|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.44|443|301|198|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.62|443|301|208|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.64|443|301|210|http/1.1|1.0|0|cloudflare|Netherlands|Ntens LTD
-45.12.219.108|8443|404|186|h2|1.0|0|cloudflare|Netherlands|Ntens LTD
-188.119.51.190|443|404|264|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.41.64|443|200|407|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.0.43|443|404|386|h2|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.32.37|443|200|339|h2|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.59.29|443|404|265|h2|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.29.143|443|404|517|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-188.119.29.153|443|404|526|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-188.119.29.187|443|200|520|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-188.119.49.154|443|302|552|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.45.9|443|200|366|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.59.105|443|200|394|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.49.196|443|200|447|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.9.50|443|200|265|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.29.235|443|200|519|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-188.119.0.138|8080|307|193|http|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.29.197|443|400|394|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-188.119.59.160|443|200|1514|http/1.1|1.0|0|cloudflare|Turkey|TurkNet Iletisim Hizmetleri...
-188.119.29.108|443|200|511|http/1.1|1.0|0|cloudflare|Turkey|Fiba Holding A.S.
-51.11.5.213|443|301|279|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.20.65|443|400|225|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.129.222|443|404|238|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.139.16|443|200|195|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.167.99|443|301|190|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.242.189|443|404|392|http/1.1|1.0|0|cloudflare|France|Microsoft Corp.
-51.11.22.233|443|404|233|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.20.217|443|500|246|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.46.18|443|200|188|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.43.123|443|401|197|h2|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.4.188|443|404|346|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.58.158|8443|200|236|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.59.151|8443|200|224|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.227.114|443|401|225|h2|1.0|0|cloudflare|France|Microsoft Corp.
-51.11.136.243|443|200|194|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.231.162|8443|200|253|http/1.1|1.0|0|cloudflare|France|Microsoft Corp.
-51.11.25.6|443|404|225|h2|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.139.234|8443|200|231|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.162.59|8443|200|248|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.167.196|8443|200|232|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.234.243|443|400|250|http/1.1|1.0|0|cloudflare|France|Microsoft Corp.
-51.11.0.29|8443|200|239|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.116.27|443|302|427|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.47.116|443|404|350|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.21.87|443|401|213|h2|1.0|0|cloudflare|UK|Microsoft Corp.
-94.103.32.11|443|303|309|h2|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.32.11|8443|303|375|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-51.11.176.203|443|200|192|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-51.11.123.14|443|200|186|http/1.1|1.0|0|cloudflare|UK|Microsoft Corp.
-94.103.32.110|443|200|342|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.30|443|302|1626|http/1.1|0.5|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.155|443|302|269|h2|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.2|443|200|361|h2|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.20|443|404|283|h2|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.36|443|200|344|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.39|443|200|342|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.40|443|200|342|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.38|443|200|354|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.35|443|200|338|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.34|443|200|341|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.37|443|200|353|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.138|8443|303|360|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.35.14|8443|401|285|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.198|443|200|378|h2|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.34.198|8443|200|596|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.35.3|443|403|272|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.35.2|443|200|286|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.35.118|443|404|423|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-94.103.35.162|443|200|284|http/1.1|1.0|0|cloudflare|Turkey|Veriteknik Bilisim Basin...
-87.99.120.212|443|200|382|http/1.1|1.0|0|cloudflare|Poland|Jerzy Krempa Telpol PPMUE
+24.245.230.19|443|404|150|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.232.41|443|200|177|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.232.37|443|200|161|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.232.135|443|200|342|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.232.66|443|200|114|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.232.76|443|301|134|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.235.15|443|200|216|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.235.6|443|403|63|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.236.230|443|200|127|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.237.4|443|200|189|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.238.6|443|200|75|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.238.3|443|301|92|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.238.2|443|301|96|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.141|443|200|152|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.178|443|200|177|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.249|443|301|93|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.250|443|301|87|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.241|443|301|89|h2|1.0|0|cloudflare|Canada|Westman Comm. Group
+24.245.239.251|443|200|93|http/1.1|1.0|0|cloudflare|Canada|Westman Comm. Group
+193.246.174.3|443|200|808|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.174.103|80|200|713|http|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.174.176|443|200|799|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.174.154|443|200|1509|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.174.81|443|403|1661|http/1.1|0.5|0|cloudflare|Iran|HESABGAR-T
+193.246.174.231|443|200|817|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.174.234|443|200|658|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+193.246.175.41|443|200|1304|http/1.1|1.0|0|cloudflare|Iran|HESABGAR-T
+45.12.100.21|443|302|475|http/1.1|1.0|0|cloudflare|Germany|area-7 IT-Services GmbH
