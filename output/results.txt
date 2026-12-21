@@ -1,69 +1,78 @@
-77.92.130.193|8443|302|507|http/1.1|1.0|0|cloudflare|Türkiye|Tpsis Teknoloji VE...
-77.92.130.194|8443|302|507|http/1.1|1.0|0|cloudflare|Türkiye|Tpsis Teknoloji VE...
-77.92.130.202|443|200|719|http/1.1|1.0|0|cloudflare|Türkiye|Tpsis Teknoloji VE...
-45.137.16.113|443|404|352|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.53|443|200|353|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.125|443|503|671|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.51|443|303|396|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.109|443|303|414|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.111|443|303|449|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.117|443|200|363|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.118|443|200|358|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.121|443|200|368|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.131|443|200|359|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.120|443|200|337|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.126|443|200|369|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.129|443|200|350|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.132|443|200|350|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.128|443|200|326|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.119|443|200|345|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.127|443|200|352|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.133|443|200|349|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.135|443|200|330|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.138|443|200|362|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.137|443|200|362|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.136|443|200|336|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.139|443|200|360|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.140|443|200|366|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.141|443|200|348|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.142|443|200|345|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.144|443|200|353|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.145|443|200|339|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.149|443|200|340|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.147|443|200|335|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.146|443|200|343|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.148|443|200|344|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.152|443|200|353|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.151|443|200|343|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.150|443|200|341|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.153|443|200|338|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.154|443|200|327|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.16.168|443|303|338|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.11|443|503|516|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.81|443|403|345|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.81|8443|200|366|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.37|443|503|524|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.83|443|503|514|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.120|443|200|348|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.116|443|404|391|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.96|443|503|349|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.14|443|404|333|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.14|8443|301|380|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.59|443|200|351|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.77|443|502|349|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.89|443|400|352|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.115|443|200|472|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.249|443|200|354|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.249|2053|200|347|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.249|2087|502|355|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.210|443|503|344|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.230|443|403|340|h2|1.0|0|cloudflare|Iran|Pishgam Rayan Dadeh...
-45.137.17.220|443|200|838|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.245|443|404|691|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.247|443|404|336|h2|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.250|443|404|364|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.252|443|404|939|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.251|443|301|369|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-45.137.17.215|443|200|780|http/1.1|1.0|0|cloudflare|Iran|PISHGAM1
-83.142.152.180|443|200|891|http/1.1|1.0|0|cloudflare|Poland|BetaNET sp. z o.o.
-83.142.152.179|443|200|672|http/1.1|1.0|0|cloudflare|Poland|BetaNET sp. z o.o.
+79.171.16.3|443|200|551|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.33|443|200|397|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.11|443|200|389|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.200|443|200|515|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.43|443|200|362|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.44|443|200|382|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.45|443|403|418|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.55|443|200|391|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.62|443|200|363|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.52|443|200|397|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.58|443|200|357|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.51|443|200|356|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.49|443|200|381|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.56|443|403|377|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.59|443|200|370|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.57|443|403|396|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.50|443|200|411|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.53|443|403|348|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.124|443|302|429|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.33|443|200|347|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.123|443|200|564|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.250|443|200|369|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.16.206|443|200|359|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.27|443|200|395|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.53|443|200|369|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.57|443|200|378|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.54|443|200|393|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.56|443|200|382|h2|1.0|0|cloudflare|Turkey|VITAL TEKNOLOJI TELEKOMUNIKASYON...
+79.171.17.50|443|200|362|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.58|443|200|398|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.71|443|200|382|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.44|443|200|372|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.43|443|200|374|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.100|8443|302|412|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.96|443|200|375|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.116|443|200|396|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.114|443|200|361|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.115|443|200|367|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.122|443|200|386|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.118|443|200|361|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.123|443|200|353|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.121|443|200|400|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.124|443|200|374|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.125|443|200|381|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.126|443|200|363|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.145|443|200|379|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.142|443|200|384|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.130|443|200|389|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.148|443|200|400|http/1.1|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.127|443|200|371|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.204|443|200|390|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.17.200|443|301|376|h2|1.0|0|cloudflare|Türkiye|VITAL Shared Hosting Platform
+79.171.18.23|443|500|643|h2|1.0|0|cloudflare|Türkiye|VITAL Customer Platform
+79.171.18.246|443|200|821|h2|1.0|0|cloudflare|Türkiye|VITAL Customer Platform
+79.171.19.26|443|200|383|h2|1.0|0|cloudflare|Türkiye|VITAL Customer Platform
+79.171.19.3|443|200|370|h2|1.0|0|cloudflare|Türkiye|VITAL Customer Platform
+79.171.19.84|443|200|373|h2|1.0|0|cloudflare|Türkiye|VITAL Customer Platform
+82.210.11.49|443|302|455|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.7.123|443|400|831|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.7.123|8443|400|404|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.3.78|443|200|599|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.16.100|443|302|375|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.1.129|443|405|367|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.9.133|443|302|428|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.9.133|8443|302|549|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.14.254|443|200|442|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.5.51|443|303|641|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.10.242|443|200|353|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.0.175|443|200|387|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.0.175|8443|200|429|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.5.170|443|302|547|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.11.205|443|302|373|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.10.248|443|200|508|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+82.210.10.22|443|200|433|http/1.1|1.0|0|cloudflare|France|Celeste SAS
+85.159.132.123|443|302|430|http/1.1|1.0|0|cloudflare|UK|GCI Network Solutions Ltd.
+85.159.132.77|443|404|696|http/1.1|1.0|0|cloudflare|UK|GCI Network Solutions Ltd.
+85.159.132.125|443|200|435|http/1.1|1.0|0|cloudflare|UK|GCI Network Solutions Ltd.
+85.159.132.127|443|302|436|http/1.1|1.0|0|cloudflare|UK|GCI Network Solutions Ltd.
