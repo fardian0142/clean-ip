@@ -1,39 +1,69 @@
-66.183.117.24|8443|200|204|http/1.1|1.0|0|cloudflare|Canada|TELUS Comm.
-66.183.92.6|8443|403|283|http/1.1|1.0|0|cloudflare|Canada|TELUS Comm.
-66.183.71.117|443|200|346|h2|1.0|0|cloudflare|Canada|TELUS Comm.
-66.183.73.144|443|200|92|http/1.1|1.0|0|cloudflare|Canada|TELUS Comm.
-66.183.142.170|443|200|99|http/1.1|1.0|0|cloudflare|Canada|TELUS Comm.
-66.183.0.38|443|200|231|h2|1.0|0|cloudflare|Canada|TELUS Comm.
-212.68.51.18|443|404|346|h2|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.18|8443|200|666|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.11|443|503|524|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.26|443|403|448|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.52|443|302|820|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.46|8443|200|676|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.106|443|200|341|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.106|8443|200|675|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.88|443|200|341|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.88|8443|200|678|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.94|443|301|350|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.108|80|404|274|http|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.108|443|404|348|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.108|8443|200|680|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.110|443|200|522|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.110|8443|200|682|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.109|80|404|254|http|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.109|443|404|338|h2|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.109|8443|200|675|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.89|443|200|338|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.89|8443|200|683|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-146.66.134.22|443|200|1860|http/1.1|1.0|0|fastly|Iran|Saman Bank Pjsc
-146.66.134.33|443|200|623|http/1.1|1.0|0|cloudflare|Iran|Saman Bank Pjsc
-146.66.134.23|443|200|1061|http/1.1|1.0|0|akamai|Iran|Saman Bank Pjsc
-212.68.51.91|8443|200|664|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.90|8443|200|673|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-212.68.51.111|8443|200|693|http/1.1|1.0|0|cloudflare|Turkey|PremierDC Veri Merkezi...
-146.66.135.23|443|500|542|http/1.1|1.0|0|cloudflare|Iran|Saman Bank Pjsc
-79.165.38.64|8443|200|715|http/1.1|1.0|0|cloudflare|Russia|CNT-network
-62.52.19.243|8080|200|204|http|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
-62.52.19.142|443|403|271|http/1.1|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
-62.52.19.189|443|403|275|http/1.1|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
-62.52.88.129|443|302|366|http/1.1|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
+45.141.214.46|443|200|410|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.46|2083|500|530|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.46|2087|500|509|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.46|2096|200|587|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.44|443|404|418|h2|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.59|443|302|427|h2|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.43|443|404|424|h2|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.53|443|403|413|h2|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.10|443|200|809|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.10|2083|200|1055|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.10|2087|200|1089|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.10|2096|200|1018|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.77|443|200|440|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.77|8443|404|641|http/1.1|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.214.103|443|500|512|h2|1.0|0|cloudflare|Brazil|Gamers Cluba
+45.141.215.95|443|421|359|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.95|8443|421|381|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.95|2053|421|360|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.102|8443|302|368|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.8|443|403|389|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.8|2096|404|366|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.82|443|200|465|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.82|8443|404|527|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.68|2096|403|353|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.35|443|403|1334|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.30|443|200|354|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.56|443|200|372|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.44|443|200|358|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.78|80|404|287|http|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.78|443|404|360|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.57|443|200|357|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.76|443|200|356|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.60|443|200|539|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.91|443|303|351|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.63|443|403|1070|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.16|443|406|722|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.19|443|400|533|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.33|443|404|347|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.6|8443|404|372|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.118|80|301|260|http|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.118|443|200|391|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.117|443|301|411|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.129|2096|404|364|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.140|443|200|359|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.142|443|200|707|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.143|443|200|357|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.155|443|200|730|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.163|443|302|348|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.231|443|303|354|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.231|8443|303|355|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.167|443|302|572|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.206|443|404|348|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.206|8443|404|351|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.221|2096|404|385|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.177|443|301|354|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.217|443|200|348|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.207|443|301|354|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.244|443|404|348|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.205|443|302|377|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.198|443|200|356|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.195|443|200|532|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.249|443|404|347|h2|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.243|443|200|361|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.239|443|302|357|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.183|8443|303|364|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.187|443|400|641|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+45.141.215.170|2096|404|356|http/1.1|1.0|0|cloudflare|Poland|1337 Svc. GmbH
+23.30.40.97|443|302|180|http/1.1|1.0|0|cloudflare|USA|Comcast Cable Comm.
+23.31.165.129|443|302|331|http/1.1|1.0|0|cloudflare|USA|Comcast Cable Comm.

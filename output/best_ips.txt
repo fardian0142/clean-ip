@@ -7504,6 +7504,7 @@
 [IP: 5.100.156.208] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=173ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=Automattic] [ASN=2635]
 [IP: 23.133.60.22] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=174ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Ariss] [Country=Canada] [Provider=Wireless Farm] [ASN=AS20082 Wireless Farm Inc.]
 [IP: 5.100.156.65] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=178ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=PDR-UK] [ASN=AS2635 Automattic, Inc]
+[IP: 23.30.40.97] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=180ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Sacramento] [Country=USA] [Provider=Comcast Cable Comm.] [ASN=AS7922 Comcast Cable Communications, LLC]
 [IP: 64.68.203.60] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=180ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=easyDNS Technologies] [ASN=16686]
 [IP: 64.68.203.165] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=188ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=easyDNS Technologies] [ASN=16686]
 [IP: 74.85.154.125] [PORT: 443] [SCORE=17] [TCP=28ms] [TTFB=200ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Collingwood] [Country=Canada] [Provider=Lanworks] [ASN=AS395544 Lanworks Inc.]
@@ -9337,4 +9338,3 @@
 [IP: 74.211.111.204] [PORT: 443] [SCORE=16] [TCP=8ms] [TTFB=218ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=25820]
 [IP: 74.211.103.128] [PORT: 8443] [SCORE=16] [TCP=8ms] [TTFB=218ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=AS25820 IT7 Networks Inc]
 [IP: 93.179.112.164] [PORT: 2096] [SCORE=16] [TCP=8ms] [TTFB=219ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=25820]
-[IP: 74.211.111.122] [PORT: 443] [SCORE=16] [TCP=8ms] [TTFB=219ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=25820]
