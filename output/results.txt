@@ -1,2 +1,49 @@
-80.176.248.31|8443|200|435|http/1.1|1.0|0|cloudflare|UK|DEMON-INT
-80.177.109.144|443|200|273|http/1.1|1.0|0|cloudflare|UK|DEMON-INT
+79.98.61.60|443|403|183|http/1.1|1.0|0|cloudflare|France|Diabolocom SAS
+79.98.61.61|443|403|205|http/1.1|1.0|0|cloudflare|France|Diabolocom SAS
+79.98.61.62|443|302|253|http/1.1|1.0|0|cloudflare|France|Diabolocom SAS
+79.98.61.55|443|403|244|http/1.1|1.0|0|cloudflare|France|Diabolocom SAS
+79.98.61.56|443|404|294|http/1.1|1.0|0|cloudflare|France|Diabolocom SAS
+77.0.42.205|443|200|236|http/1.1|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
+77.8.217.207|443|200|746|http/1.1|1.0|0|cloudflare|Germany|Telefonica Deutschland GmbH
+194.1.192.112|443|200|273|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.112|2083|200|695|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.112|2087|200|694|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.112|2096|200|679|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.86|443|404|537|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.20|443|200|740|h2|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.19|443|200|269|h2|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.10|443|301|270|h2|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+194.1.192.59|443|404|542|http/1.1|1.0|0|cloudflare|Turkey|Mahsum Celik trading...
+91.189.111.111|443|502|1305|http/1.1|0.5|0|cloudflare|France|Trident Mediguard
+91.189.111.111|8443|200|211|h2|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.133|443|403|359|http/1.1|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.133|8443|200|342|h2|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.130|443|200|214|h2|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.138|443|200|217|http/1.1|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.142|8443|302|212|http/1.1|1.0|0|cloudflare|France|Trident Mediguard
+91.189.111.181|8443|200|280|http/1.1|1.0|0|cloudflare|France|Trident Mediguard
+14.202.248.68|443|404|887|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.248.71|443|404|865|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+14.202.248.70|443|404|889|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+108.163.158.209|443|302|75|http/1.1|1.0|0|cloudflare|USA|Leaseweb Canada
+108.163.158.209|2083|200|391|http/1.1|1.0|0|cloudflare|USA|Leaseweb Canada
+108.163.158.209|2087|200|415|http/1.1|1.0|0|cloudflare|USA|Leaseweb Canada
+108.163.158.209|2096|200|407|http/1.1|1.0|0|cloudflare|USA|Leaseweb Canada
+108.163.159.140|443|302|77|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.132.227|443|301|1369|http/1.1|0.5|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.57|443|200|594|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.57|2083|200|88|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.57|2087|200|222|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.57|2096|200|250|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+14.202.249.230|443|404|776|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+108.163.149.244|443|404|110|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.153.75|443|502|69|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.61|443|403|81|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.61|2083|200|86|h2|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.61|2087|200|262|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.147.61|2096|200|247|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.137.136|443|303|142|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.137.136|8443|303|129|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.137.170|443|301|70|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.132.250|443|301|1114|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
+108.163.132.228|443|301|940|http/1.1|1.0|0|cloudflare|Canada|Leaseweb Canada
