@@ -1771,6 +1771,7 @@
 [IP: 46.243.74.20] [PORT: 443] [SCORE=19] [TCP=135ms] [TTFB=187ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Pulsnitz] [Country=Germany] [Provider=Secuconnect KG] [ASN=AS211600 SECUPAY AG]
 [IP: 45.141.118.251] [PORT: 443] [SCORE=19] [TCP=136ms] [TTFB=186ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Slough] [Country=UK] [Provider=YottaSrc] [ASN=213535]
 [IP: 45.93.170.74] [PORT: 443] [SCORE=19] [TCP=137ms] [TTFB=196ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Turunc Smart Bilgisayar...] [ASN=48011]
+[IP: 81.20.67.52] [PORT: 443] [SCORE=19] [TCP=139ms] [TTFB=162ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=City of London] [Country=UK] [Provider=NTT America] [ASN=AS2914 NTT America, Inc.]
 [IP: 80.73.35.20] [PORT: 443] [SCORE=19] [TCP=140ms] [TTFB=182ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Düsseldorf] [Country=Germany] [Provider=DDoS Protection by...] [ASN=AS20899 Tick Trading Software AG]
 [IP: 80.79.53.43] [PORT: 443] [SCORE=19] [TCP=140ms] [TTFB=186ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Chesterfield] [Country=UK] [Provider=Fibre Assets] [ASN=AS205975 connect fibre]
 [IP: 46.243.75.111] [PORT: 443] [SCORE=19] [TCP=140ms] [TTFB=190ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Pulsnitz] [Country=Germany] [Provider=Secuconnect KG] [ASN=AS211600 SECUPAY AG]
@@ -9339,4 +9340,3 @@
 [IP: 31.25.189.127] [PORT: 443] [SCORE=17] [TCP=108ms] [TTFB=194ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cranleigh] [Country=UK] [Provider=Memset] [ASN=AS50957 MEMSET Ltd]
 [IP: 80.190.80.63] [PORT: 443] [SCORE=17] [TCP=108ms] [TTFB=196ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Portsmouth] [Country=UK] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 80.190.84.132] [PORT: 443] [SCORE=17] [TCP=108ms] [TTFB=200ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Portsmouth] [Country=UK] [Provider=Contabo GmbH] [ASN=51167]
-[IP: 31.25.189.123] [PORT: 443] [SCORE=17] [TCP=109ms] [TTFB=166ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cranleigh] [Country=UK] [Provider=Memset] [ASN=AS50957 MEMSET Ltd]
