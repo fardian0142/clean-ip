@@ -1,94 +1,20 @@
-46.227.24.200|443|200|1640|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.24.142|8443|200|1305|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.26.60|80|404|415|http|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.26.60|443|404|503|h2|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.28.165|443|200|1640|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.29.178|443|200|541|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.29.197|80|200|807|http|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.30.125|80|302|540|http|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.30.125|443|200|561|h2|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.30.7|443|200|664|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-46.227.31.170|8443|200|1169|http/1.1|1.0|0|cloudflare|Russia|LLC Teledyne Systems Ltd.
-23.178.0.2|443|302|269|http/1.1|1.0|0|cloudflare|Canada|TelKel inc.
-23.178.0.27|443|200|263|http/1.1|1.0|0|cloudflare|Canada|TelKel inc.
-91.230.58.18|443|200|303|http/1.1|1.0|0|cloudflare|Poland|ADB Polska
-91.230.58.70|443|302|458|http/1.1|1.0|0|cloudflare|Poland|ADB Polska
-91.230.59.22|443|302|362|http/1.1|1.0|0|cloudflare|Poland|ADB Polska
-2.57.72.11|443|200|324|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.133|443|301|409|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.213|8443|200|548|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.220|443|200|364|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.10|443|400|481|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.4|443|200|277|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.18|443|401|317|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.14|443|200|339|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.85|443|403|488|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.21|443|302|342|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.23|443|401|297|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.27|443|200|319|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.29|443|400|442|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.72|443|401|343|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.77|443|302|454|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.2|443|403|294|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.33|443|200|355|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.41|443|403|455|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.56|443|302|445|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.91|443|403|530|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.108|443|302|457|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.119|443|302|435|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.124|443|404|433|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.154|443|200|302|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.135|443|200|296|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.82|443|200|304|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.186|443|503|281|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.195|443|302|335|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.183|443|302|425|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.196|443|302|346|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.219|443|200|321|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.218|443|403|468|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.231|443|200|316|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.240|443|200|306|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.241|443|200|283|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.242|443|200|321|h2|1.0|0|cloudflare|France|OELIS SARL
-2.57.72.243|443|200|338|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.244|443|200|352|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.245|443|200|323|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.72.249|443|200|313|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.11|443|401|290|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.10|443|200|316|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.14|443|401|292|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.15|443|401|312|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.16|443|200|317|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.19|443|403|345|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.20|443|400|463|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.22|443|403|347|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.25|443|200|276|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.26|443|200|287|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.27|443|401|308|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.28|443|400|457|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.30|443|200|323|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.59|443|302|459|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.98|443|302|364|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.34|443|200|318|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.58|443|200|317|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.65|443|302|279|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.69|443|303|308|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.68|443|401|326|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.86|443|200|331|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.85|443|200|333|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.109|443|404|534|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.78|443|200|362|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.137|443|200|308|h2|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.116|443|302|422|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.112|443|302|430|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.136|443|302|427|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.150|443|200|301|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.201|443|200|331|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.202|443|200|313|http/1.1|1.0|0|cloudflare|France|Oelis Sarl
-2.57.73.215|443|401|312|http/1.1|1.0|0|cloudflare|France|OELIS SARL
-31.172.31.235|443|200|352|h2|1.0|0|cloudflare|Germany|rrbone
-31.172.31.214|443|403|276|http/1.1|1.0|0|cloudflare|Germany|rrbone
-31.172.31.196|443|403|405|http/1.1|1.0|0|cloudflare|Germany|LWLcom GmbH
-31.172.31.250|443|503|267|h2|1.0|0|cloudflare|Germany|LWLcom GmbH
-31.172.32.12|443|404|263|http/1.1|1.0|0|cloudflare|Germany|LWLcom GmbH
-31.172.32.196|443|404|268|http/1.1|1.0|0|cloudflare|Germany|CDN more-specific
+91.198.194.28|443|400|325|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.80|443|404|331|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.26|443|200|217|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.27|443|200|214|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.12|443|200|268|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.17|443|302|366|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+91.198.194.16|443|302|280|http/1.1|1.0|0|cloudflare|Poland|Kancelaria Prezesa Rady...
+27.33.103.2|443|200|455|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.33.103.146|443|404|662|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.33.103.182|443|200|764|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.33.103.194|443|403|642|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.33.103.226|443|403|677|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+83.83.43.243|8443|200|434|http/1.1|1.0|0|cloudflare|Netherlands|Vodafone Ziggo
+83.86.170.215|443|200|262|http/1.1|1.0|0|cloudflare|Netherlands|ZIGGO-CM
+83.82.172.3|443|200|293|http/1.1|1.0|0|cloudflare|Netherlands|ZIGGO-CM
+83.86.112.241|8443|200|459|http/1.1|1.0|0|cloudflare|Netherlands|Vodafone Libertel B.V.
+62.16.42.156|443|401|432|http/1.1|1.0|0|cloudflare|Russia|MTS PJSC
+62.16.42.91|443|403|412|http/1.1|1.0|0|cloudflare|Russia|MTS PJSC
+62.16.41.237|443|302|342|http/1.1|1.0|0|cloudflare|Russia|MTS PJSC
+62.16.43.15|8443|301|660|h2|1.0|0|gcore|Russia|MTS PJSC
