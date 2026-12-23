@@ -1,1 +1,22 @@
-91.199.51.194|443|404|413|http/1.1|1.0|0|cloudflare|Poland|IQ PL Sp. z o.o.
+61.68.115.110|443|200|498|h2|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.117.123|8443|200|824|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.119.101|443|302|539|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.120.32|8443|200|794|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.120.73|8443|200|819|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.120.246|443|401|485|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.120.95|8443|200|800|http/1.1|0.5|0|cloudflare|Australia|TPG Net Pty
+61.68.121.39|443|404|404|h2|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.121.101|8443|200|1084|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.121.164|8443|200|831|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.123.227|8443|200|780|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.126.69|443|503|396|h2|1.0|0|cloudflare|Australia|TPG Net Pty
+61.68.126.226|443|200|398|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+103.2.168.5|443|200|535|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.168.46|443|200|559|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.168.116|443|302|449|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.41|443|200|989|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.9|443|200|1030|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.13|443|200|388|h2|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.8|443|200|499|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.143|443|400|712|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
+103.2.169.231|443|400|801|http/1.1|1.0|0|cloudflare|Australia|Aussie Fibre Pty
