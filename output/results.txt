@@ -1,58 +1,22 @@
-97.64.111.170|443|404|67|h2|1.0|0|cloudflare|USA|IT7 Networks
-97.64.111.169|443|502|77|http/1.1|1.0|0|cloudflare|USA|IT7 Networks
-37.19.1.80|443|301|456|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.80|8443|502|448|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.73|443|302|364|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.68|443|301|734|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.153|443|200|358|h2|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.155|443|200|366|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.172|443|303|372|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.177|443|301|447|h2|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.145|443|302|764|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.183|443|200|628|h2|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.202|443|502|1612|http/1.1|0.5|0|cloudflare|Russia|SISTelecom
-37.19.1.207|443|302|774|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.193|443|200|445|h2|1.0|0|cloudflare|Russia|SISTelecom
-37.19.2.12|443|200|449|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.2.42|443|302|812|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.1.253|443|302|360|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.208|443|200|385|h2|1.0|0|cloudflare|Russia|SISTelecom
-37.19.2.44|443|200|454|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.1.250|443|200|361|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.2.98|443|200|461|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.1.230|443|404|872|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.1.234|443|301|757|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
-37.19.2.181|443|200|576|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.4.20|443|404|735|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.4.19|443|404|746|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.3.84|443|200|377|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.3.69|443|200|911|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.4.67|8443|502|409|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.4.51|443|404|358|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.4.54|443|404|735|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.43|443|401|364|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.37|443|403|449|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.99|443|200|616|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.132|443|200|462|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.133|443|404|786|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.134|443|302|525|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.138|443|301|361|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.179|443|404|743|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.181|443|302|739|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.7.33|8443|401|360|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.155|443|302|457|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.156|443|200|368|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.158|443|200|369|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.161|443|200|638|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.173|443|401|453|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.7.28|443|302|737|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.187|443|404|732|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.7.29|443|200|367|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.7.50|443|200|466|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.194|443|403|700|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.196|443|200|360|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
-37.19.6.223|443|302|453|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
-62.220.18.236|443|400|926|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel Deutschland GmbH
-62.220.18.236|8443|400|512|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel Deutschland GmbH
-62.220.7.22|443|500|510|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel GmbH
-62.220.25.1|8443|200|821|http/1.1|1.0|0|cloudflare|Germany|Versatel Deutschland
+64.34.40.14|443|200|108|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.84|443|200|107|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.32|443|200|96|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.34|443|200|110|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.101|443|200|99|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.72|443|200|100|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.86|443|200|93|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.45|443|200|115|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.60|443|200|109|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.42|443|200|113|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.79|443|403|103|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.81|443|200|117|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.56|443|200|102|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.93|443|200|105|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.78|443|200|115|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.99|443|200|110|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+64.34.40.106|443|200|106|http/1.1|1.0|0|cloudflare|USA|Aptum Technologies
+91.241.55.11|443|403|341|h2|1.0|0|cloudflare|Türkiye|Verilink Bilisim Teknolojileri...
+91.241.55.11|2083|200|812|http/1.1|1.0|0|cloudflare|Türkiye|Verilink Bilisim Teknolojileri...
+91.241.55.11|2096|200|825|http/1.1|1.0|0|cloudflare|Türkiye|Verilink Bilisim Teknolojileri...
+91.241.55.9|443|302|322|http/1.1|1.0|0|cloudflare|Türkiye|Verilink Bilisim Teknolojileri...
+91.241.55.14|443|404|475|http/1.1|1.0|0|cloudflare|Türkiye|Verilink Bilisim Teknolojileri...
