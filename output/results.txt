@@ -1,32 +1,58 @@
-80.86.32.45|443|404|608|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.32.46|443|200|374|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.32.68|443|200|371|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.32.69|443|404|606|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.32.61|443|404|619|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.32.60|443|200|374|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.33.46|443|200|370|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.33.62|443|200|448|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.35.30|443|200|303|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.35.89|443|403|1151|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.35.69|443|200|371|http/1.1|1.0|0|cloudflare|UK|SCCIS Network
-80.86.35.223|443|503|599|http/1.1|1.0|0|cloudflare|UK|SCCIS Network
-80.86.35.222|443|503|605|http/1.1|1.0|0|cloudflare|UK|SCCIS Network
-80.86.35.247|443|403|774|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.36.82|443|403|760|http/1.1|1.0|0|cloudflare|UK|SCCIS Network
-80.86.36.81|443|403|751|http/1.1|1.0|0|cloudflare|UK|SCCIS Network
-80.86.38.137|443|404|449|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.44.67|443|404|613|http/1.1|1.0|0|cloudflare|UK|ISP4Business - Prime Point
-80.86.44.199|443|404|654|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.141|443|404|601|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.143|443|404|603|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.142|443|404|610|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.133|443|404|301|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.147|443|302|372|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.152|443|404|603|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.151|443|404|611|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.45.155|443|302|399|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.46.4|443|404|676|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.46.69|443|404|516|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.46.87|443|404|714|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-80.86.46.99|443|200|539|http/1.1|1.0|0|cloudflare|UK|Specialist Computer Centres...
-77.39.107.64|443|200|446|h2|1.0|0|cloudflare|Russia|Stavropol branch of...
+97.64.111.170|443|404|67|h2|1.0|0|cloudflare|USA|IT7 Networks
+97.64.111.169|443|502|77|http/1.1|1.0|0|cloudflare|USA|IT7 Networks
+37.19.1.80|443|301|456|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.80|8443|502|448|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.73|443|302|364|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.68|443|301|734|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.153|443|200|358|h2|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.155|443|200|366|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.172|443|303|372|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.177|443|301|447|h2|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.145|443|302|764|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.183|443|200|628|h2|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.202|443|502|1612|http/1.1|0.5|0|cloudflare|Russia|SISTelecom
+37.19.1.207|443|302|774|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.193|443|200|445|h2|1.0|0|cloudflare|Russia|SISTelecom
+37.19.2.12|443|200|449|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.2.42|443|302|812|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.1.253|443|302|360|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.208|443|200|385|h2|1.0|0|cloudflare|Russia|SISTelecom
+37.19.2.44|443|200|454|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.1.250|443|200|361|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.2.98|443|200|461|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.1.230|443|404|872|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.1.234|443|301|757|http/1.1|1.0|0|cloudflare|Russia|SISTelecom
+37.19.2.181|443|200|576|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.4.20|443|404|735|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.4.19|443|404|746|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.3.84|443|200|377|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.3.69|443|200|911|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.4.67|8443|502|409|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.4.51|443|404|358|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.4.54|443|404|735|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.43|443|401|364|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.37|443|403|449|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.99|443|200|616|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.132|443|200|462|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.133|443|404|786|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.134|443|302|525|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.138|443|301|361|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.179|443|404|743|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.181|443|302|739|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.7.33|8443|401|360|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.155|443|302|457|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.156|443|200|368|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.158|443|200|369|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.161|443|200|638|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.173|443|401|453|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.7.28|443|302|737|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.187|443|404|732|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.7.29|443|200|367|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.7.50|443|200|466|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.194|443|403|700|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.196|443|200|360|h2|1.0|0|cloudflare|Russia|SIS Laboratory's
+37.19.6.223|443|302|453|http/1.1|1.0|0|cloudflare|Russia|SIS Laboratory's
+62.220.18.236|443|400|926|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel Deutschland GmbH
+62.220.18.236|8443|400|512|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel Deutschland GmbH
+62.220.7.22|443|500|510|http/1.1|1.0|0|cloudflare|Germany|1&1 Versatel GmbH
+62.220.25.1|8443|200|821|http/1.1|1.0|0|cloudflare|Germany|Versatel Deutschland
