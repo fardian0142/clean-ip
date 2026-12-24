@@ -1,8 +1,20 @@
-176.67.64.41|80|200|462|http|1.0|0|cloudflare|Iran|KOL IP
-176.67.64.35|80|200|470|http|1.0|0|cloudflare|Iran|KOL IP
-176.67.64.31|80|200|459|http|1.0|0|cloudflare|Iran|KOL IP
-176.67.64.60|80|200|461|http|1.0|0|cloudflare|Iran|KOL IP
-176.67.66.142|443|200|1548|http/1.1|1.0|0|cloudflare|Iran|Khalij Fars Online
-176.67.68.10|443|200|1583|http/1.1|1.0|0|cloudflare|Iran|Khalij Fars Online
-176.67.68.65|443|200|1520|http/1.1|1.0|0|cloudflare|Iran|Khalij Fars Online
-176.67.68.254|443|200|1583|http/1.1|1.0|0|cloudflare|Iran|Khalij Fars Online
+64.118.241.206|8443|200|122|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.245.31|443|200|123|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.241.91|443|200|58|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.227.236|8443|200|130|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.229.45|443|200|131|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.235.80|443|403|82|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.235.80|8443|404|73|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.224.219|8443|200|126|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.230.83|8443|200|123|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.233.14|443|200|284|http/1.1|0.5|0|cloudflare|Canada|Execulink Telecom
+64.118.228.101|8443|200|121|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.231.78|8443|200|132|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.246.123|8443|200|114|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.233.90|443|200|161|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.252.103|8443|200|139|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+64.118.230.219|8443|200|130|http/1.1|1.0|0|cloudflare|Canada|Execulink Telecom
+27.32.35.46|443|400|1363|http/1.1|0.5|0|cloudflare|Australia|AAPT Ltd.
+27.32.35.118|443|400|734|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.35.218|443|403|1027|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.35.238|443|302|491|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
