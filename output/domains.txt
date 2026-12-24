@@ -61,7 +61,6 @@ llmometrics.b-cdn.net
 login.live.com
 login.microsoftonline.com
 mad1.es.hosten.nu
-mail.arvandfreezone.com
 mail.bijanfood.com
 mail.bnagroup.net
 mail.partcorp.ir
@@ -90,6 +89,7 @@ schema.org
 search.google.com
 sentry.io
 serverless.parastorage.com
+signup.microsoft.com
 so-feed.codev.wixapps.net
 static.parastorage.com
 static.wixstatic.com
