@@ -1,59 +1,49 @@
-62.64.129.63|443|401|252|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.129.246|443|403|206|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.226|8443|403|710|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.2|8443|400|523|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.200|443|400|560|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.200|8443|302|538|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.222|443|400|565|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.222|8443|302|485|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.96|8443|200|471|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.252|8443|302|306|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.98|443|400|437|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.247|443|302|272|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.116|443|200|422|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.127|443|400|442|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.181|443|302|358|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.168|443|400|483|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.166|443|200|481|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.212|443|403|387|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.241|443|401|297|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.4|443|400|472|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.37|443|302|375|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.216|443|403|369|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.131.232|443|403|441|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.92|443|400|567|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.92|8443|302|475|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.57|443|302|261|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.86|443|200|256|h2|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.144|443|200|307|h2|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.129|443|400|484|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.132.109|8443|302|326|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.26|443|302|357|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.114|443|404|223|h2|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.114|8443|302|235|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.2|443|200|344|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.82|443|200|425|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.83|443|200|383|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.74|443|200|383|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.75|443|200|444|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.98|443|200|387|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.102|443|200|423|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.122|443|200|368|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.126|443|200|378|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.138|443|200|352|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.142|443|200|396|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.154|443|200|328|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.146|443|200|252|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.150|443|200|215|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.182|443|200|322|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.194|443|200|557|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.134.198|443|200|347|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.172|443|301|223|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.26|443|400|426|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.22|443|200|415|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.58|443|200|395|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.62|443|400|1033|http/1.1|0.5|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.134|443|403|418|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.138|443|200|394|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.174|443|200|273|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
-62.64.135.250|443|302|292|http/1.1|1.0|0|cloudflare|UK|AllPoints Fibre Networks Ltd.
+81.89.249.100|443|403|608|http/1.1|1.0|0|cloudflare|Germany|DTS-Service
+37.16.90.180|443|308|616|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.180|8080|400|563|http|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.9|443|200|664|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.30|443|404|623|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.35|443|401|675|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.80|443|403|550|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.69|443|403|540|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.70|443|301|615|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.136|443|200|819|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.126|443|403|547|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.125|443|400|810|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.102|443|404|650|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.150|443|401|640|h2|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.153|443|404|604|http/1.1|1.0|0|cloudflare|Russia|Icewood LLC
+37.16.90.222|443|403|562|h2|1.0|0|cloudflare|Russia|Icewood LLC
+23.131.36.9|443|200|235|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.21|80|404|100|http|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.21|443|503|120|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.149|443|200|232|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.186|8443|303|204|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.204|443|302|287|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.246|443|200|69|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.235|443|404|210|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.234|80|404|45|http|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.234|443|404|118|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.223|80|404|52|http|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.223|443|404|73|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.254|443|200|133|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.22|443|404|121|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.23|80|404|45|http|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.23|443|404|123|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.54|443|200|212|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.50|443|200|206|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.230|443|200|107|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.236|443|404|222|http/1.1|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.232|443|200|522|h2|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.237|80|404|57|http|1.0|0|cloudflare|USA|Jouleworks
+23.131.36.237|443|404|74|h2|1.0|0|cloudflare|USA|Jouleworks
+193.31.7.13|443|403|914|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.11|443|503|865|h2|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.12|443|503|932|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.17|443|500|868|h2|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.53|443|503|872|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.9|443|200|589|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.2|443|200|529|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.1|443|200|546|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.18|443|403|834|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
+193.31.7.50|443|503|855|http/1.1|1.0|0|cloudflare|Turkey|Warpiris Bilisim Teknolojileri...
