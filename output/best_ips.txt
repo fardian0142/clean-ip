@@ -1778,6 +1778,7 @@
 [IP: 104.245.200.123] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=100ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Gotekky] [ASN=AS63447 Gotekky]
 [IP: 104.245.201.17] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=100ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Gotekky] [ASN=AS63447 Gotekky]
 [IP: 23.90.71.250] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=151ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Washington] [Country=USA] [Provider=OrionVM] [ASN=62685]
+[IP: 80.79.63.35] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=157ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Fibre Assets] [ASN=205975]
 [IP: 104.245.201.233] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=165ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Gotekky] [ASN=63447]
 [IP: 31.187.71.218] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=168ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Maidenhead] [Country=UK] [Provider=Iomart Cloud Svc. Ltd.] [ASN=AS20860 IOMART CLOUD SERVICES LIMITED]
 [IP: 103.119.217.39] [PORT: 443] [SCORE=19] [TCP=77ms] [TTFB=171ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Hawk Host] [ASN=AS20068 Hawk Host Inc.]
@@ -9377,4 +9378,3 @@
 [IP: 16.64.97.27] [PORT: 443] [SCORE=17] [TCP=16ms] [TTFB=156ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Columbus] [Country=USA] [Provider=Amazon Data Svc. Ireland] [ASN=AS8987 Amazon Technologies Inc.]
 [IP: 69.166.117.90] [PORT: 443] [SCORE=17] [TCP=16ms] [TTFB=158ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=CIK Telecom INC] [ASN=AS54614 CIK Telecom INC]
 [IP: 65.181.116.184] [PORT: 443] [SCORE=17] [TCP=16ms] [TTFB=159ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Dallas] [Country=USA] [Provider=WHG Hosting Svc.] [ASN=36454]
-[IP: 13.185.209.209] [PORT: 443] [SCORE=17] [TCP=16ms] [TTFB=160ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Columbus] [Country=USA] [Provider=Amazon.com] [ASN=16509]

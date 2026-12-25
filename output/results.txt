@@ -1,29 +1,21 @@
-92.119.70.252|443|302|416|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
-92.119.71.211|443|302|850|http/1.1|1.0|0|cloudflare|Iran|Tose'h Fanavari Ertebabat...
-78.41.92.108|443|503|539|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.92.50|443|200|587|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.92.122|443|200|355|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.92.142|443|400|534|h2|1.0|0|cloudflare|Russia|Regit network
-78.41.92.162|443|403|553|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.93.230|443|403|722|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.229|443|404|375|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.65|443|200|338|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.66|443|303|371|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.188|443|403|448|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.198|443|200|887|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.180|443|307|340|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.94.147|443|200|417|h2|1.0|0|cloudflare|Russia|Regit network
-78.41.95.100|443|200|588|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.95.61|443|200|379|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.95.62|443|301|430|http/1.1|1.0|0|cloudflare|Russia|Regit network
-78.41.95.182|443|502|1587|http/1.1|0.5|0|cloudflare|Russia|Regit network
-65.61.237.157|443|302|455|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.195.160|443|200|170|h2|1.0|0|cloudflare|Canada|In2net Network
-65.61.236.217|443|200|160|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.236.217|2083|200|340|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.236.217|2087|200|339|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.236.217|2096|200|337|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.200.10|443|200|335|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.199.186|443|200|166|http/1.1|1.0|0|cloudflare|Canada|In2net Network
-65.61.237.214|443|302|181|h2|1.0|0|cloudflare|Canada|In2net Network
-65.61.237.154|8443|302|168|http/1.1|1.0|0|cloudflare|Canada|In2net Network
+80.79.63.16|8080|307|114|http|1.0|0|cloudflare|UK|Fibre Assets
+80.79.63.82|8080|307|115|http|1.0|0|cloudflare|UK|Fibre Assets
+80.79.63.20|443|404|156|http/1.1|1.0|0|cloudflare|UK|Fibre Assets
+80.79.63.18|443|400|235|http/1.1|1.0|0|cloudflare|UK|Fibre Assets
+80.79.63.35|443|404|157|h2|1.0|0|cloudflare|UK|Fibre Assets
+80.79.63.65|443|403|254|http/1.1|1.0|0|cloudflare|UK|Fibre Assets
+92.61.161.60|443|200|166|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.62|443|200|165|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.71|443|200|170|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.72|443|401|257|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.73|443|200|167|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.81|443|200|184|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.82|443|401|262|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.83|443|200|172|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.109|443|200|191|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.119|443|200|309|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.199|443|302|168|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.113|443|401|175|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.130|443|403|166|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.161.131|443|403|164|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
+92.61.163.253|443|200|208|http/1.1|1.0|0|cloudflare|France|M6 Distribution Digital SAS
