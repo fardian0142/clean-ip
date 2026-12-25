@@ -1,16 +1,91 @@
-67.213.69.182|443|301|209|http/1.1|1.0|0|cloudflare|Canada|Ontario
-67.213.69.182|8443|200|132|http/1.1|1.0|0|cloudflare|Canada|Ontario
-67.213.69.79|443|404|140|http/1.1|1.0|0|cloudflare|Canada|Ontario
-67.213.69.178|443|200|78|h2|1.0|0|cloudflare|Canada|Ontario
-14.201.202.26|8443|200|738|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
-46.102.174.10|443|302|275|http/1.1|1.0|0|cloudflare|Turkey|Turk Akreditasyon Kurumu
-46.102.174.9|443|418|282|http/1.1|1.0|0|cloudflare|Turkey|Turk Akreditasyon Kurumu
-46.102.174.18|443|418|289|http/1.1|1.0|0|cloudflare|Turkey|Turk Akreditasyon Kurumu
-14.201.202.126|443|302|516|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
-81.88.96.26|443|200|202|http/1.1|1.0|0|cloudflare|France|WITBE
-81.88.96.91|443|403|309|http/1.1|1.0|0|cloudflare|France|WITBE
-81.88.96.96|443|301|203|h2|1.0|0|cloudflare|France|WITBE
-81.88.96.213|443|302|200|http/1.1|1.0|0|cloudflare|France|WITBE
-81.88.96.223|443|403|308|http/1.1|1.0|0|cloudflare|France|WITBE
-81.88.96.222|443|404|372|h2|1.0|0|cloudflare|France|WITBE
-81.88.96.20|443|202|203|http/1.1|1.0|0|cloudflare|France|WITBE
+81.88.99.13|443|301|488|h2|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.11|443|301|425|h2|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.15|443|301|391|h2|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.16|443|301|308|h2|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.12|443|403|362|http/1.1|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.14|443|403|379|http/1.1|1.0|0|cloudflare|France|Witbe S.A
+81.88.99.2|443|202|384|http/1.1|1.0|0|cloudflare|France|Witbe S.A
+81.88.104.108|443|200|736|http/1.1|1.0|0|cloudflare|France|BE-INTERXION
+81.88.104.216|443|200|430|http/1.1|1.0|0|cloudflare|France|BE-INTERXION
+81.88.104.44|8443|200|427|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.105.70|443|200|491|http/1.1|1.0|0|cloudflare|France|BE-INTERXION
+81.88.105.212|443|302|704|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.197|443|403|691|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.107.4|443|302|339|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.196|443|403|696|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.43|443|301|698|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.42|443|302|344|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.49|443|200|455|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.106.41|443|400|605|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+81.88.107.6|443|200|378|http/1.1|1.0|0|cloudflare|France|Digital Frankfurt GmbH
+45.130.48.2|443|403|389|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.3|443|403|371|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.5|443|403|408|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.9|443|403|369|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.17|443|403|368|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.66|443|403|383|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.51|443|403|377|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.28|443|403|391|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.14|443|403|379|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.26|443|403|336|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.15|443|403|367|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.11|443|403|402|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.36|443|403|400|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.65|443|403|376|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.106|443|403|310|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.109|443|403|316|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.68|443|200|909|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.27|443|403|383|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.108|443|301|797|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.71|443|200|856|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.55|443|403|398|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.16|443|403|364|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.31|443|403|354|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.54|443|403|378|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.59|443|403|316|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.35|443|403|392|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.70|443|403|416|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.69|443|403|371|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.38|443|200|449|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.48|443|404|803|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.49|443|403|434|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.102|443|403|355|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.98|443|403|368|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.105|443|403|312|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.62|443|403|374|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.67|443|403|357|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.44|443|403|358|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.58|443|403|396|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.34|443|403|324|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.104|443|403|404|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.103|443|403|307|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.48.97|443|403|303|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.13|443|403|335|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.8|443|403|323|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.9|443|403|429|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.15|443|403|340|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.4|443|403|328|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.7|443|301|279|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.18|443|404|536|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.19|443|200|807|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.23|443|403|426|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.24|443|403|420|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.40|443|200|354|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.39|443|200|385|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.31|443|400|402|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.38|443|200|395|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.37|443|200|330|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.41|443|403|391|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.58|443|200|360|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.57|443|403|403|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.99|443|403|463|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.100|443|403|401|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.98|443|200|388|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.49.101|443|403|418|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.51.1|443|503|386|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.51.9|443|404|366|h2|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.51.2|443|403|321|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+77.240.48.90|443|200|601|http/1.1|1.0|0|cloudflare|UK|Telappliant Ltd.
+77.240.48.138|443|200|718|h2|1.0|0|cloudflare|UK|Telappliant Ltd.
+45.130.51.246|443|302|299|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
+45.130.51.248|443|302|447|http/1.1|1.0|0|cloudflare|France|Xynergy Groupe SAS
