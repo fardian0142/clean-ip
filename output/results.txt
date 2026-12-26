@@ -1,104 +1,62 @@
-14.202.183.205|8443|200|909|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-45.133.250.13|443|200|498|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.13|8443|200|352|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.5|443|200|485|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.5|8443|200|358|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.4|443|200|496|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.4|8443|200|353|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.20|443|200|487|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.20|8443|200|361|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.133.250.130|443|404|349|http/1.1|1.0|0|cloudflare|USA|Global Layer B.V.
-45.152.168.63|443|302|429|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.6|443|301|869|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.100|443|200|574|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.100|8443|302|756|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.59|443|403|433|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.110|443|302|868|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.99|443|403|640|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.93|443|404|435|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.131|443|302|666|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.141|443|200|430|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.179|443|200|437|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.128|8443|301|683|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.244|443|302|896|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.79|443|200|584|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.79|8443|302|764|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.200|443|302|435|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.168.203|443|401|575|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.62|443|302|462|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.75|443|200|1027|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.38|443|200|1162|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.244|443|400|719|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.199|443|302|871|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.169.219|443|200|425|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.132|443|200|547|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.80|443|404|439|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.39|443|403|421|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.5|443|200|424|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.24|443|200|426|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.37|443|301|716|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.171|8443|200|661|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.81|443|302|434|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.91|443|200|440|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.161|443|302|884|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.183|443|307|435|h2|1.0|0|cloudflare|Russia|Mega Tec LLC
-45.152.170.55|8443|200|1432|http/1.1|1.0|0|cloudflare|Russia|Mega Tec LLC
-23.133.80.25|443|200|307|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.27|443|302|125|h2|1.0|0|cloudflare|USA|FractalVision
-23.133.80.49|443|200|335|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.65|443|200|310|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.33|443|200|378|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.66|443|200|243|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.66|443|200|507|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.82|443|200|504|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-23.133.80.82|443|200|306|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.84|443|200|368|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.85|443|200|297|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.165|443|403|924|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.164|443|303|936|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-23.133.80.129|443|200|359|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.194|443|200|971|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.194|2083|200|1543|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.194|2087|200|1128|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.194|2096|200|730|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.213|443|404|422|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.237|443|200|417|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.211|443|502|625|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.226|443|404|406|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.245|443|200|858|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.201|443|200|536|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.179|443|404|900|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.244|443|200|1405|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.233|443|503|667|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.233|2083|200|944|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.233|2087|200|1205|http/1.1|0.5|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.109|443|200|1087|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-23.133.80.193|443|200|294|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.198|443|200|263|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.205|443|302|1391|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-23.133.80.202|443|200|297|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.203|443|200|276|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.205|443|200|270|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.208|443|200|271|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.209|443|302|339|http/1.1|1.0|0|cloudflare|USA|FractalVision
-23.133.80.211|443|200|371|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.166|443|403|404|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.167|443|200|409|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.169|443|200|944|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.168|443|200|530|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.171|443|200|537|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.170|443|200|419|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.196|443|200|517|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-23.133.80.214|443|200|301|http/1.1|1.0|0|cloudflare|USA|FractalVision
-185.63.113.178|443|200|511|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.210|443|200|513|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.219|443|200|403|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.212|443|200|408|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.228|443|200|508|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.235|443|200|838|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.254|443|200|417|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.251|443|200|1145|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.250|443|502|412|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.249|443|404|845|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.234|443|301|533|h2|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
-185.63.113.214|443|202|1382|http/1.1|1.0|0|cloudflare|Iran|Avaye Segal Net Co. PJS
+5.10.44.168|443|400|841|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.12|443|200|624|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.6|443|200|1297|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.11|443|200|1676|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.91|443|200|1782|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.174|443|200|1713|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.138|443|200|357|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.44.198|443|200|1750|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.45.254|443|200|357|h2|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.45.24|443|200|356|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.45.77|443|200|685|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.46.10|443|200|695|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.45.186|443|200|1834|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.46.28|443|200|455|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.45.49|8443|200|787|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.46.210|80|301|263|http|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.46.210|443|404|350|h2|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.46.182|443|200|632|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.50|443|200|353|h2|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.47|443|200|1752|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.150|443|400|573|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.187|443|200|1733|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.233|443|200|358|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+5.10.47.181|443|200|1671|http/1.1|1.0|0|cloudflare|Germany|BITel Gesellschaft fuer...
+78.140.203.242|443|200|497|http/1.1|1.0|0|cloudflare|Russia|Prometey
+78.140.203.230|8443|302|443|http/1.1|1.0|0|cloudflare|Russia|Prometey
+78.140.196.194|8080|400|340|http|1.0|0|cloudflare|Russia|JSC "Severen-Telecom"
+78.140.223.55|443|200|677|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.252|2096|404|443|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.115|443|301|631|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.223|443|302|634|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.208.41|443|200|405|h2|1.0|0|cloudflare|Russia|OOO Centr-Media
+78.140.196.219|443|200|339|h2|1.0|0|cloudflare|Russia|JSC "Severen-Telecom"
+78.140.199.164|443|200|342|http/1.1|1.0|0|cloudflare|Russia|JSC "Severen-Telecom"
+78.140.220.34|443|200|361|http/1.1|1.0|0|cloudflare|Russia|IT-Grad LLC
+78.140.223.83|80|301|336|http|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.83|443|404|464|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.221.29|443|302|382|http/1.1|1.0|0|cloudflare|Russia|IT-Grad LLC
+78.140.220.18|443|200|355|h2|1.0|0|cloudflare|Russia|IT-Grad LLC
+78.140.193.86|8443|302|444|http/1.1|1.0|0|cloudflare|Russia|Prometey LLC
+78.140.223.229|443|400|677|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.229|8443|400|666|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.116|443|404|588|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.203.252|443|200|337|h2|1.0|0|cloudflare|Russia|Prometey
+78.140.193.11|443|200|334|http/1.1|1.0|0|cloudflare|Russia|Prometey LLC
+78.140.205.37|443|200|428|http/1.1|1.0|0|cloudflare|Russia|Prometey
+78.140.221.92|443|404|713|http/1.1|1.0|0|cloudflare|Russia|IT-Grad LLC
+78.140.223.93|443|403|451|h2|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.223.69|2096|404|446|http/1.1|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.216.169|443|200|758|http/1.1|0.5|0|cloudflare|Russia|Osinovaja-Roshha LLC
+78.140.223.155|443|421|554|h2|1.0|0|cloudflare|Kazakhstan|Enterprise Cloud
+78.140.201.234|443|302|472|http/1.1|1.0|0|cloudflare|Russia|Prometey
+78.140.197.162|443|404|668|http/1.1|1.0|0|cloudflare|Russia|JSC "Severen-Telecom"
+23.111.240.143|443|404|306|http/1.1|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.240.41|80|404|232|http|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.240.41|443|404|312|h2|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.64|443|404|311|http/1.1|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.128|443|200|304|http/1.1|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.184|80|404|237|http|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.184|443|404|310|http/1.1|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.185|80|404|245|http|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
+23.111.241.185|443|404|303|http/1.1|1.0|0|cloudflare|Netherlands|SERVERS-COM-AMS
