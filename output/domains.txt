@@ -212,7 +212,6 @@ kit.fontawesome.com
 lanefire.net
 launchpad.net
 link.id
-love.wholisthealth.com
 mail.brainfeed.study
 mail.doziersmobilemechanics.com
 mail.ekgld.com
@@ -438,7 +437,6 @@ vps-1c8eb9c3.vps.ovh.us
 vps-270dbb57.vps.ovh.us
 vps-28102f02.vps.ovh.us
 vps-28ee3997.vps.ovh.us
-vps-2b6beff3.vps.ovh.us
 vps-2c1a1535.vps.ovh.us
 vps-2ddea525.vps.ovh.us
 vps-31c1d800.vps.ovh.us
