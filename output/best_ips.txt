@@ -9085,6 +9085,7 @@
 [IP: 45.128.207.155] [PORT: 443] [SCORE=18] [TCP=159ms] [TTFB=287ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=AdminVPS OOO] [ASN=AS211642 AdminVPS OOO]
 [IP: 5.253.235.242] [PORT: 443] [SCORE=18] [TCP=159ms] [TTFB=300ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 5.134.14.5] [PORT: 443] [SCORE=18] [TCP=160ms] [TTFB=210ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
+[IP: 91.244.248.133] [PORT: 443] [SCORE=18] [TCP=160ms] [TTFB=219ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Gdansk] [Country=Poland] [Provider=PCPD1] [ASN=AS12831 Technical University of Gdansk, Academic Computer Center TASK]
 [IP: 5.134.14.188] [PORT: 443] [SCORE=18] [TCP=160ms] [TTFB=221ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 13.192.132.165] [PORT: 443] [SCORE=18] [TCP=160ms] [TTFB=222ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=Amazon.com] [ASN=AS16509 Amazon.com, Inc.]
 [IP: 81.17.217.107] [PORT: 443] [SCORE=18] [TCP=160ms] [TTFB=227ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Berlin] [Country=Germany] [Provider=mpex GmbH] [ASN=AS35833 mpex GmbH]
@@ -9399,5 +9400,3 @@
 [IP: 5.35.98.34] [PORT: 443] [SCORE=18] [TCP=173ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=JSC IOT] [ASN=29182]
 [IP: 31.200.248.139] [PORT: 443] [SCORE=18] [TCP=173ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Start2 LLC] [ASN=61400]
 [IP: 89.37.231.153] [PORT: 443] [SCORE=18] [TCP=173ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Pantin] [Country=France] [Provider=Netcom Group SAS] [ASN=AS207147 Nexera SAS]
-[IP: 91.236.86.72] [PORT: 443] [SCORE=18] [TCP=173ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rząska] [Country=Poland] [Provider=MyNET Sp. z o.o.] [ASN=AS60624 MyNET Sp. z o.o.]
-[IP: 37.148.201.80] [PORT: 443] [SCORE=18] [TCP=173ms] [TTFB=297ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Strasbourg] [Country=France] [Provider=Host Europe GmbH] [ASN=21499]
