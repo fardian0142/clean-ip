@@ -4,6 +4,7 @@
 940791060416-7csa8f6lbar39rhkmbqt5big47k9m469.apps.googleusercontent.com
 a.ai
 a.link
+aagroup.wordjackorange.com
 about.gitlab.com
 access.no
 accessworks.tech
@@ -66,6 +67,7 @@ bartendingnews.com
 bbcgoodfood.com
 beelup.com
 bestlinesoft.com
+bikedemia.ru
 bio.uaau.pro
 blog.legitwebsite.net
 bootstrapmade.com
@@ -78,7 +80,6 @@ builder.tutorialesatualcance.com
 button.is
 bwmain.bandaworks.cloud
 caprover.com
-careclim.com
 casaboampools.ca
 cathequim-dev.agroo.net.ve
 cdn.jsdelivr.net
@@ -175,7 +176,6 @@ haveibeenpwned.com
 help.backspace.cl
 help.mikrotik.com
 helpcenter.onlyoffice.com
-helpdesk.bitrix24.ru
 host.ecutec1.work
 host.ecutec3.work
 hostvn.net
@@ -224,6 +224,7 @@ m29479.contaboserver.net
 m29497.contaboserver.net
 m29509.contaboserver.net
 m30332.contaboserver.net
+mack.emeireles.com.br
 mail.aproxima.app
 mail.artificialic.com
 mail.astidweb.com
@@ -287,6 +288,7 @@ mscontables.com
 mt.lv
 mulberryoutlet.warleyplace.org.uk
 multimedia.sigmun.cl
+mx.linkedin.com
 mx01.tiremoto.com.br
 n8n.io
 neon.dev
@@ -325,7 +327,6 @@ portal.leveltecnologia.com.br
 poste.io
 posthog.store
 primefaces.org
-pub-90418c8a4e914f838f699448dff42799.r2.dev
 pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev
 public-assets.envato-static.com
 quve.ir
@@ -357,6 +358,7 @@ seusite.com
 sicp.ec
 simplestartmarketing.media
 sistema.fabricadaalegria.com
+sitio.valor.com.mx
 smtp.stressknotrelief.com
 snell.autos
 soporte.pactos.co
@@ -394,7 +396,6 @@ tropicgreenfarms.com
 twitter.com
 tzcode.tech
 uat-proxy.plesk.com
-ui.design
 uisp.com
 ul.is
 unitropico.edu.co
@@ -409,6 +410,7 @@ user.store
 va-tl.com
 vagina.homes
 validator.wuv.email
+valor.com.mx
 vestbanen.dk
 vmd167420.contaboserver.net
 vmd172354.contaboserver.net
@@ -517,7 +519,6 @@ vmi1725297.contaboserver.net
 vmi1726898.contaboserver.net
 vmi1729028.contaboserver.net
 vmi1733319.contaboserver.net
-vmi1743913.contaboserver.net
 vmi1797996.contaboserver.net
 vmi1798377.contaboserver.net
 vmi1798445.contaboserver.net
@@ -537,6 +538,7 @@ vmi1938659.contaboserver.net
 vmi1939509.contaboserver.net
 vmi1939639.contaboserver.net
 vmi1941025.contaboserver.net
+vmi1941325.contaboserver.net
 vmi1942247.contaboserver.net
 vmi1942973.contaboserver.net
 vmi1943090.contaboserver.net
@@ -639,6 +641,7 @@ vmi2408440.contaboserver.net
 vmi2409590.contaboserver.net
 vmi2416839.contaboserver.net
 vmi2418581.contaboserver.net
+vmi2421868.contaboserver.net
 vmi2428022.contaboserver.net
 vmi2434080.contaboserver.net
 vmi2434485.contaboserver.net
