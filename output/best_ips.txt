@@ -363,6 +363,7 @@
 [IP: 16.64.19.111] [PORT: 443] [SCORE=20] [TCP=11ms] [TTFB=110ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Columbus] [Country=USA] [Provider=Amazon Data Svc. Ireland] [ASN=AS8987 Amazon Technologies Inc.]
 [IP: 13.140.39.123] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=49ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Carlstadt] [Country=USA] [Provider=Contabo] [ASN=AS40021 Contabo Inc.]
 [IP: 13.140.34.108] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=121ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Carlstadt] [Country=USA] [Provider=Contabo] [ASN=40021]
+[IP: 23.133.80.27] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=125ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=FractalVision] [ASN=397248]
 [IP: 16.64.125.101] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=134ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Columbus] [Country=USA] [Provider=Amazon Data Svc. Ireland] [ASN=AS8987 Amazon Technologies Inc.]
 [IP: 213.142.152.202] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=144ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Philadelphia] [Country=USA] [Provider=ADEOX] [ASN=397563]
 [IP: 84.17.45.129] [PORT: 443] [SCORE=20] [TCP=12ms] [TTFB=147ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=Datacamp Ltd.] [ASN=60068]
@@ -9422,4 +9423,3 @@
 [IP: 62.138.8.179] [PORT: 443] [SCORE=18] [TCP=165ms] [TTFB=275ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Strasbourg] [Country=France] [Provider=velia.net Netdienste GmbH] [ASN=AS29066 velia.net Internetdienste GmbH]
 [IP: 5.134.14.202] [PORT: 443] [SCORE=18] [TCP=165ms] [TTFB=279ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warndon] [Country=UK] [Provider=UKDedicated]
 [IP: 2.59.189.128] [PORT: 443] [SCORE=18] [TCP=165ms] [TTFB=284ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Bonneville] [Country=France] [Provider=D-lake SAS] [ASN=AS49028 D-LAKE SAS]
-[IP: 5.250.252.225] [PORT: 443] [SCORE=18] [TCP=165ms] [TTFB=287ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Türkiye] [Provider=Erhan Mahmut trading...] [ASN=AS59674 Erhan Mahmut trading as "Aysima Bilisim Teknolojileri"]
