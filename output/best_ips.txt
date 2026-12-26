@@ -5210,6 +5210,7 @@
 [IP: 31.7.6.75] [PORT: 443] [SCORE=18] [TCP=93ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hengelo] [Country=Netherlands] [Provider=Previder B.V.] [ASN=20847]
 [IP: 45.157.197.181] [PORT: 443] [SCORE=18] [TCP=93ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Bressuire] [Country=France] [Provider=HTsense SASU] [ASN=204145]
 [IP: 176.57.247.121] [PORT: 443] [SCORE=18] [TCP=93ms] [TTFB=297ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rouen] [Country=France] [Provider=Serinya Telecom SAS] [ASN=197883]
+[IP: 93.94.164.5] [PORT: 443] [SCORE=18] [TCP=93ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Global Service Provider S.A.] [ASN=AS34749 GLOBAL SERVICE PROVIDER S.A.]
 [IP: 31.7.0.123] [PORT: 443] [SCORE=18] [TCP=93ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hengelo] [Country=Netherlands] [Provider=Previder B.V.] [ASN=20847]
 [IP: 23.140.136.228] [PORT: 443] [SCORE=18] [TCP=94ms] [TTFB=112ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Georgetown] [Country=USA] [Provider=RiverNet, LLC] [ASN=AS400732 RiverNet, LLC]
 [IP: 23.133.160.82] [PORT: 443] [SCORE=18] [TCP=94ms] [TTFB=131ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cincinnatus] [Country=USA] [Provider=Clarity Connect] [ASN=AS10882 Clarity Connect Inc]
@@ -9376,4 +9377,3 @@
 [IP: 69.10.237.214] [PORT: 443] [SCORE=17] [TCP=13ms] [TTFB=165ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=OnX Enterprise Solutions] [ASN=AS23136 OnX Enterprise Solutions Inc.]
 [IP: 104.36.150.18] [PORT: 443] [SCORE=17] [TCP=13ms] [TTFB=165ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Vancouver] [Country=Canada] [Provider=Idigital Net] [ASN=AS54643 Idigital Internet Inc.]
 [IP: 23.149.28.148] [PORT: 443] [SCORE=17] [TCP=13ms] [TTFB=166ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=NetLab Global] [ASN=AS979 NetLab Global]
-[IP: 104.36.150.206] [PORT: 443] [SCORE=17] [TCP=13ms] [TTFB=166ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Vancouver] [Country=Canada] [Provider=Idigital Net] [ASN=54643]
