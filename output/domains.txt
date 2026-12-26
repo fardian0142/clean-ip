@@ -14,7 +14,6 @@ cdn.jsdelivr.net
 cdn.prod.website-files.com
 cdn.rudderlabs.com
 cdnjs.cloudflare.com
-cinny.in
 codeberg.org
 community.nginx.org
 creativecommons.org
@@ -24,8 +23,8 @@ developers.google.com
 docs.gitea.com
 docs.karlsruhe.freifunk.net
 docs.nextcloud.com
-e10.ycpi.deb.yahoo.com
-e9.ycpi.deb.yahoo.com
+e13.ycpi.deb.yahoo.com
+e16.ycpi.deb.yahoo.com
 entropia.de
 example.com
 f.ai
@@ -85,7 +84,9 @@ jekyllrb.com
 jitsi.github.io
 jitsi.rdslicense.ir
 js.stripe.com
+kiberdoktor.hopto.org
 kubernetes.entropia.de
+leda.asemanhost.com
 legend.no
 librenms.noc.gulas.ch
 link.id
@@ -93,8 +94,6 @@ lists.entropia.de
 mail.entropia.de
 mail.vzffnrmo.de
 maps.app.goo.gl
-matrix.entropia.de
-matrix.org
 matrix.to
 metis.dnsprovide.com
 net.noc.gulas.ch
