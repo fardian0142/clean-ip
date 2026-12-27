@@ -7789,6 +7789,7 @@
 [IP: 91.199.204.186] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=bunny] [TYPE=HTTPS] [SNI=bunny.net] [City=Istanbul] [Country=Turkey] [Provider=Flex TR Information...] [ASN=AS57419 FLEX TR Bilisim Sanayi Ticaret Ltd. Sti.]
 [IP: 185.136.206.236] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=DEHOST INTERNET VE...] [ASN=47516]
 [IP: 78.41.55.73] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Marseille] [Country=France] [Provider=Optima Concept Sarl] [ASN=AS209966 OPTIMA CONCEPT SARL]
+[IP: 80.65.12.173] [PORT: 443] [SCORE=18] [TCP=135ms] [TTFB=202ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Madrid] [Country=Spain] [Provider=InterXion ES] [ASN=AS48152 Digital Frankfurt GmbH]
 [IP: 37.130.252.230] [PORT: 443] [SCORE=18] [TCP=135ms] [TTFB=204ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lichfield] [Country=UK] [Provider=Virtual1 Ltd.] [ASN=AS47474 Virtual1 Limited]
 [IP: 31.24.231.7] [PORT: 443] [SCORE=18] [TCP=135ms] [TTFB=208ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=THG HOSTING LIMITED] [ASN=13213]
 [IP: 16.61.180.201] [PORT: 443] [SCORE=18] [TCP=135ms] [TTFB=221ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Amazon.com] [ASN=16509]
@@ -9416,4 +9417,3 @@
 [IP: 91.242.224.177] [PORT: 8443] [SCORE=18] [TCP=157ms] [TTFB=258ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Groupe convergence.com SAS] [ASN=AS39305 Groupe convergence.com SAS]
 [IP: 45.141.255.94] [PORT: 443] [SCORE=18] [TCP=157ms] [TTFB=258ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rotenburg (Wümme)] [Country=Germany] [Provider=Marco Bungalski GmbH] [ASN=AS59790 Marco Bungalski GmbH]
 [IP: 5.134.10.205] [PORT: 443] [SCORE=18] [TCP=157ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Worcester] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
-[IP: 5.134.12.225] [PORT: 443] [SCORE=18] [TCP=157ms] [TTFB=261ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
