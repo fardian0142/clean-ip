@@ -1444,6 +1444,7 @@
 [IP: 45.78.14.75] [PORT: 2096] [SCORE=19] [TCP=49ms] [TTFB=87ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Los Angeles] [Country=USA] [Provider=IT7 Networks] [ASN=AS25820 IT7 Networks Inc]
 [IP: 104.193.63.47] [PORT: 443] [SCORE=19] [TCP=49ms] [TTFB=92ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=Canada] [Provider=Start Comm.] [ASN=AS40788 Start Communications]
 [IP: 16.146.164.74] [PORT: 8443] [SCORE=19] [TCP=49ms] [TTFB=96ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Boardman] [Country=USA] [Provider=Amazon.com] [ASN=16509]
+[IP: 66.187.193.3] [PORT: 443] [SCORE=19] [TCP=49ms] [TTFB=182ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Hive Data Center] [ASN=AS33185 Hive Data Center Inc.]
 [IP: 74.113.2.199] [PORT: 443] [SCORE=19] [TCP=50ms] [TTFB=52ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=The Ontario Educational...] [ASN=AS22766 The Ontario Educational Communications Authority]
 [IP: 72.251.6.181] [PORT: 443] [SCORE=19] [TCP=50ms] [TTFB=55ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cambridge] [Country=Canada] [Provider=OVH SAS] [ASN=16276]
 [IP: 8.8.6.70] [PORT: 443] [SCORE=19] [TCP=50ms] [TTFB=57ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Newtown Square] [Country=USA] [Provider=FreedomPay] [ASN=AS35872 FreedomPay, Inc.]
@@ -9420,4 +9421,3 @@
 [IP: 45.143.131.62] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=232ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=cloudflare.com] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=xTom Japan Corp.] [ASN=AS3258 xTom Japan Corporation]
 [IP: 45.156.87.168] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=242ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=TechTies] [ASN=AS197170 TechTies Inc.]
 [IP: 5.134.14.59] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=245ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
-[IP: 5.134.14.237] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=249ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
