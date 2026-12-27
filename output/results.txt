@@ -1,54 +1,33 @@
-84.38.218.167|443|302|350|http/1.1|1.0|0|cloudflare|Poland|Stowarzyszenie Olawska Telewizja...
-84.38.220.5|8443|200|593|http/1.1|1.0|0|cloudflare|Poland|Stowarzyszenie Olawska Telewizja...
-84.38.219.221|443|200|1410|http/1.1|1.0|0|cloudflare|Poland|Stowarzyszenie Olawska Telewizja...
-91.217.166.11|443|404|320|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.11|2087|404|326|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.3|2096|403|310|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.6|443|200|383|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.17|2096|403|484|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.5|443|200|468|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.30|443|400|1110|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.30|8443|400|1221|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.59|443|400|517|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.59|8443|400|472|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.59|2083|400|479|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.59|2087|400|485|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.34|443|200|321|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.134|8443|404|434|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.134|2053|301|497|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.134|2083|301|504|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.134|2087|301|499|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.134|2096|301|473|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.49|443|404|347|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.49|2096|404|473|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.40|2053|400|473|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.40|2087|400|481|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.41|2096|404|370|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.90|2096|403|364|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.56|443|403|321|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.56|2087|301|461|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.123|8443|400|513|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.123|2053|400|527|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.123|2083|400|505|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.123|2087|400|511|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.123|2096|400|523|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.47|443|403|483|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.84|443|400|373|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.84|8443|301|516|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.84|2096|403|313|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.124|443|404|591|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.124|2053|404|689|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.124|2083|404|688|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.85|2053|200|1103|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.86|2053|200|1028|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.71|443|200|802|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.121|443|404|478|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.121|2053|404|488|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.121|2083|404|483|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.83|443|301|463|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.91|2083|400|357|h2|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.140|443|400|834|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.89|2053|200|805|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.186|443|400|442|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.186|8443|400|478|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
-91.217.166.95|2096|404|453|http/1.1|1.0|0|cloudflare|Iran|Mohammad Taha Mashhorrodi
+79.136.187.152|443|200|617|http/1.1|1.0|0|cloudflare|Russia|TOMTEL networks
+79.136.163.151|8443|200|832|http/1.1|1.0|0|cloudflare|Russia|CJSC "ER-Telecom Holding"...
+27.32.166.30|8443|302|341|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.166.10|443|400|643|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.166.110|443|200|333|h2|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.166.2|443|400|1490|http/1.1|0.5|0|cloudflare|Australia|AAPT Ltd.
+27.32.166.194|443|403|514|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+27.32.166.234|443|303|341|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+46.18.48.105|443|200|297|http/1.1|1.0|0|cloudflare|UK|Advanced IT Svc....
+46.18.52.22|443|302|707|h2|1.0|0|cloudflare|UK|Advanced IT Svc....
+46.18.52.93|443|200|367|http/1.1|1.0|0|cloudflare|UK|Advanced IT Svc....
+46.18.52.126|443|200|1004|http/1.1|1.0|0|cloudflare|UK|Advanced IT Svc....
+5.250.232.4|443|200|353|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.31|443|200|424|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.21|443|200|356|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.218|443|200|840|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.254|443|403|355|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.254|8443|200|684|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.249|8443|200|695|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.108|443|200|451|h2|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.106|443|200|341|h2|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.171|443|200|338|h2|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.232.148|8443|200|696|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.15|8443|200|696|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.154|443|200|474|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.86|443|500|512|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.207|443|302|381|h2|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.207|8443|302|340|h2|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.156|443|404|519|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.156|8443|200|852|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.157|80|400|340|http|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.157|8443|302|637|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
+5.250.233.161|8443|200|902|http/1.1|1.0|0|cloudflare|Russia|Fortex AS48166
