@@ -8067,6 +8067,7 @@
 [IP: 82.215.24.50] [PORT: 443] [SCORE=18] [TCP=144ms] [TTFB=257ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Basingstoke] [Country=UK] [Provider=Southern Comm.] [ASN=59395]
 [IP: 45.131.64.65] [PORT: 8443] [SCORE=18] [TCP=144ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany] [Provider=Florian Kolb] [ASN=58087]
 [IP: 5.253.234.171] [PORT: 443] [SCORE=18] [TCP=144ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
+[IP: 91.90.187.250] [PORT: 8443] [SCORE=18] [TCP=144ms] [TTFB=260ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Krakow] [Country=Poland] [Provider=3S S.A. LIR] [ASN=AS31242 P4 Sp. z o.o.]
 [IP: 81.17.218.56] [PORT: 443] [SCORE=18] [TCP=144ms] [TTFB=260ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Berlin] [Country=Germany] [Provider=mpex GmbH] [ASN=AS35833 mpex GmbH]
 [IP: 80.88.207.75] [PORT: 443] [SCORE=18] [TCP=144ms] [TTFB=264ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Canterbury] [Country=UK] [Provider=OrbitalNet Net UK] [ASN=AS24916 Orbital Net Ltd]
 [IP: 79.98.143.55] [PORT: 443] [SCORE=18] [TCP=144ms] [TTFB=265ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Moscow] [Country=Russia] [Provider=Technology & Networks Co] [ASN=AS30833 Technology & Networks LLC]
@@ -9418,4 +9419,3 @@
 [IP: 45.143.131.97] [PORT: 2083] [SCORE=18] [TCP=161ms] [TTFB=246ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=cloudflare.com] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=xTom Japan Corp.] [ASN=3258]
 [IP: 5.134.14.161] [PORT: 443] [SCORE=18] [TCP=161ms] [TTFB=250ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
 [IP: 2.59.189.29] [PORT: 443] [SCORE=18] [TCP=161ms] [TTFB=251ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Bonneville] [Country=France] [Provider=D-lake SAS] [ASN=AS49028 D-LAKE SAS]
-[IP: 91.90.191.99] [PORT: 443] [SCORE=16] [TCP=139ms] [TTFB=415ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Krakow] [Country=Poland] [Provider=3S S.A. LIR] [ASN=AS31242 P4 Sp. z o.o.]
