@@ -1,172 +1,110 @@
-62.148.172.176|443|303|335|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.172.176|8443|403|315|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.17|443|301|547|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.17|8443|303|317|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.108|443|200|504|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.108|8443|303|318|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-23.93.243.204|80|301|127|http|1.0|0|cloudflare|USA|Sonic Telecom LLC
-23.93.243.204|443|404|256|http/1.1|1.0|0|cloudflare|USA|Sonic Telecom LLC
-62.148.167.115|443|200|347|http/1.1|1.0|0|cloudflare|Netherlands|Uniserver Net B.V.
-62.148.187.58|443|503|411|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.117|443|200|398|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.162.230|443|301|325|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.140|443|200|423|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-23.93.104.109|443|200|261|h2|1.0|0|cloudflare|USA|Sonic Telecom LLC
-62.148.177.107|443|500|414|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-23.93.87.137|8443|200|380|http/1.1|1.0|0|cloudflare|USA|Sonic Telecom LLC
-23.93.77.153|8443|200|356|http/1.1|1.0|0|cloudflare|USA|Sonic Telecom LLC
-62.148.187.134|443|200|518|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.134|8443|303|340|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.145|443|200|464|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.90|443|200|400|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.58|443|500|952|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.172.19|443|200|371|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.114|443|200|320|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.187.54|443|503|402|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.163|443|200|556|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.163|8443|303|308|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.185.146|443|200|521|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.146|8443|303|343|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.18|443|200|513|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.185.18|8443|303|310|http/1.1|1.0|0|cloudflare|Netherlands|INTERNAL-DENIT
-62.148.167.247|443|404|306|h2|1.0|0|cloudflare|Netherlands|Uniserver Net B.V.
-62.148.191.149|443|200|385|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.55|443|403|342|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.189.124|443|200|554|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.189.124|8443|303|355|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.187.142|443|200|448|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.191.127|443|200|295|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.162.70|443|403|570|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.182.13|443|200|422|h2|1.0|0|cloudflare|Netherlands|Denit Networks
-62.148.167.236|443|404|619|http/1.1|0.5|0|cloudflare|Netherlands|Uniserver Net B.V.
-62.148.162.155|443|200|323|http/1.1|1.0|0|cloudflare|Netherlands|Denit Networks
-213.232.124.2|443|200|470|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.6|443|200|468|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.34|443|303|742|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.34|8443|303|547|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.78|443|200|410|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.78|2083|200|870|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.78|2087|200|898|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.78|2096|200|940|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.141|443|200|913|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.130|443|200|1198|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.250|443|404|390|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.131|443|200|366|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.114|443|200|747|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.117|80|302|276|http|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.117|443|302|377|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.245|2096|404|661|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.244|2087|404|504|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.26|443|200|497|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.43|443|200|434|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.124.115|443|200|764|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.97|443|404|586|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.111|443|200|470|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.23|8443|403|546|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.38|443|302|434|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.34|443|302|440|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.72|443|200|358|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.62|8443|500|1175|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.20|443|302|388|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.82|2096|404|395|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.49|443|200|457|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.49|2083|200|1161|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.49|2087|200|953|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.105|443|400|565|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.105|2053|400|534|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.105|2096|400|529|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.108|443|400|522|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.108|2053|400|540|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.108|2096|400|545|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.109|443|400|548|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.109|2053|400|549|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.109|2096|400|562|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.100|443|200|371|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.114|443|200|505|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.194|443|200|471|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.78|443|503|397|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.131|443|200|461|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.130|443|200|461|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.125.133|443|404|362|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.98|443|200|466|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.99|443|200|368|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.100|443|200|453|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.200|80|301|300|http|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.200|443|404|410|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.198|80|301|310|http|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.198|443|404|397|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.127.29|443|301|1527|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.127.19|443|301|1414|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.126.162|443|200|487|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.127.21|443|302|449|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-74.113.176.2|443|401|186|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.176.1|443|401|191|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.176.4|443|401|182|h2|1.0|0|cloudflare|Canada|RF Now
-213.232.126.226|443|302|397|http/1.1|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.127.27|443|200|383|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-213.232.127.194|443|404|388|h2|1.0|0|cloudflare|Iran|Toesegaran Shabakeh Arseh...
-74.113.177.1|443|401|152|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.177.3|443|401|138|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.177.2|443|401|170|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.176.70|8443|200|244|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.177.231|8080|307|145|http|1.0|0|cloudflare|Canada|RF Now
-74.113.176.238|8443|200|146|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.176.242|443|200|362|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.177.56|443|200|154|http/1.1|0.5|0|cloudflare|Canada|RF Now
-74.113.177.142|8443|200|276|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.179.36|443|401|173|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.149|443|401|168|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.166|443|200|301|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.178.184|443|200|290|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.178.172|443|200|150|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.179.189|443|401|164|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.197|443|401|152|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.193|443|401|134|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.196|443|401|160|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.64|443|200|146|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.179.209|443|401|129|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.217|443|401|182|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.219|443|401|145|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.179.222|443|401|187|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.10|443|401|136|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.9|443|401|175|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.1|443|401|156|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.131|443|200|246|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.132|443|200|237|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.179.113|443|404|167|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.200|443|200|199|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.207|443|200|267|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.235|443|200|143|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.202|443|200|367|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.179.190|443|200|162|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.3|443|401|119|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.181.19|443|200|317|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.83|443|200|263|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.155|443|303|172|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.180.238|443|200|165|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.1|443|401|151|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.182.2|443|401|172|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.214|443|403|277|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.3|443|401|173|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.180.242|443|200|124|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.67|443|401|204|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.182.70|443|401|177|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.181.9|443|404|100|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.10|443|200|146|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.106|443|200|156|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.144|443|200|124|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.130|443|401|206|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.182.129|443|401|149|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.182.131|443|401|169|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.181.198|443|200|228|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.181.214|443|401|316|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.11|443|301|170|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.193|443|401|174|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.183.2|443|401|175|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.183.1|443|401|179|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.183.10|8443|200|273|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.183.3|443|401|159|h2|1.0|0|cloudflare|Canada|RF Now
-74.113.182.45|443|403|190|http/1.1|1.0|0|cloudflare|Canada|RF Now
-74.113.182.246|443|200|314|http/1.1|1.0|0|cloudflare|Canada|RF Now
-91.210.127.43|443|404|466|http/1.1|1.0|0|cloudflare|Netherlands|Fundaments B.V.
-91.210.127.54|443|302|437|http/1.1|1.0|0|cloudflare|Netherlands|Fundaments B.V.
+45.150.174.26|443|404|633|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.27|443|403|379|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.28|443|200|374|h2|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.28|8443|404|404|h2|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.6|443|400|409|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.6|8443|400|420|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.4|443|400|400|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.4|8443|400|432|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.2|443|400|426|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.2|8443|400|402|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.96|443|407|388|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.90|443|407|424|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.88|443|407|425|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.98|443|407|332|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.174.25|443|404|864|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.12|443|400|368|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.12|8443|400|351|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.8|443|400|407|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.8|8443|400|424|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.10|443|400|393|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.10|8443|400|434|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.14|443|400|431|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.14|8443|400|358|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.22|443|400|414|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.22|8443|400|429|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.18|443|400|382|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.18|8443|400|428|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.20|443|400|422|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.20|8443|400|364|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.16|443|400|371|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.16|8443|400|342|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.24|443|400|395|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.24|8443|400|412|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.28|443|400|365|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.28|8443|400|360|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.26|443|400|388|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.26|8443|400|398|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.30|443|400|422|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.30|8443|400|405|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.34|443|400|343|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.34|8443|400|384|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.38|443|400|338|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.38|8443|400|438|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.46|443|400|419|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.46|8443|400|415|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.42|443|400|362|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.42|8443|400|461|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.40|443|400|337|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.40|8443|400|378|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.36|443|400|373|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.36|8443|400|391|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.44|443|400|348|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.44|8443|400|366|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.48|443|400|346|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+45.150.175.48|8443|400|437|http/1.1|1.0|0|cloudflare|Germany|Clouvider Ltd.
+128.127.168.32|443|503|1180|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.32|8443|404|486|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.46|443|200|1470|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.12|443|200|490|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.11|443|503|1532|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.45|443|404|792|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.20|443|404|1608|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.17|443|404|1188|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.39|443|302|877|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.55|443|302|1329|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.29|443|404|1745|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.102|8443|404|495|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.85|443|404|1654|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.87|443|503|1201|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.90|443|404|1613|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.92|443|302|485|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.99|443|503|774|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.98|443|404|1659|http/1.1|0.5|0|cloudflare|Turkey|Aktek Network
+128.127.168.109|443|404|860|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.116|443|503|1367|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.139|443|404|504|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.139|8443|404|485|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.124|443|421|403|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.167|443|200|888|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.146|443|301|361|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.187|443|200|810|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.201|443|401|760|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.214|443|403|577|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.223|443|404|1647|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.224|443|404|1448|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.229|443|200|874|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.245|443|200|526|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.237|443|200|553|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.244|443|404|810|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.168.232|443|200|678|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.39|443|404|1152|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.42|443|404|1570|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.54|443|404|1843|http/1.1|0.5|0|cloudflare|Turkey|Aktek Network
+128.127.169.32|443|404|1652|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.53|443|404|1588|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.51|443|404|801|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.55|443|404|698|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.11|443|404|745|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.68|443|301|530|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.31|443|301|902|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.33|443|404|1206|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.71|443|503|1362|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.66|443|200|893|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.52|443|200|729|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.56|443|404|1182|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+128.127.169.62|443|404|1622|http/1.1|1.0|0|cloudflare|Turkey|Aktek Network
+77.238.113.64|80|200|474|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
+77.238.113.216|80|200|466|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
+77.238.114.15|80|200|470|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
+77.238.115.87|80|200|472|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
