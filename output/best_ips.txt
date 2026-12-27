@@ -8717,6 +8717,7 @@
 [IP: 16.164.55.102] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=285ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tel Aviv] [Country=Israel] [Provider=Amazon.com] [ASN=AS16509 Amazon.com, Inc.]
 [IP: 5.134.8.87] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=286ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=34282]
 [IP: 62.141.48.47] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=287ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Erfurt] [Country=Germany] [Provider=Keyweb AG IP Network] [ASN=AS31103 Keyweb AG]
+[IP: 109.72.149.104] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=288ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Tangram Canada DC Serverius] [ASN=AS198972 TANGRAM CANADA INC]
 [IP: 16.164.67.45] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tel Aviv] [Country=Israel] [Provider=Amazon.com] [ASN=AS16509 Amazon.com, Inc.]
 [IP: 80.87.206.101] [PORT: 2087] [SCORE=18] [TCP=150ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=OVH SAS] [ASN=AS16276 OVH SAS]
 [IP: 37.58.53.101] [PORT: 8443] [SCORE=18] [TCP=150ms] [TTFB=291ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany] [Provider=LeaseWeb DE] [ASN=AS28753 Leaseweb Deutschland GmbH]
@@ -9417,4 +9418,3 @@
 [IP: 5.134.11.58] [PORT: 443] [SCORE=18] [TCP=158ms] [TTFB=260ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK]
 [IP: 5.134.13.144] [PORT: 443] [SCORE=18] [TCP=158ms] [TTFB=260ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 5.134.11.140] [PORT: 443] [SCORE=18] [TCP=158ms] [TTFB=265ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
-[IP: 178.157.41.226] [PORT: 443] [SCORE=18] [TCP=158ms] [TTFB=268ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Eupen] [Country=Belgium] [Provider=Sewan Belgium SA] [ASN=AS196755 Sewan Belgium SA]
