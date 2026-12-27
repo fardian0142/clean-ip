@@ -1,14 +1,3 @@
-2.59.21.188:443:158:h2:cloudflare.com:
-91.227.104.98:8443:148::cloudflare.com:
-91.227.105.95:8443:147::cloudflare.com:
-46.227.129.79:443:137::cloudflare.com:
-46.227.130.53:443:137:h2:cloudflare.com:
-46.227.130.36:443:143:h2:cloudflare.com:
-194.27.32.25:443:186::cloudflare.com:
-194.27.79.139:443:190:h2:cloudflare.com:
-194.27.148.53:443:176:http/1.1:cloudflare.com:
-194.27.217.47:443:201:http/1.1:cloudflare.com:
-194.27.79.140:443:187:h2:cloudflare.com:
-194.27.213.137:443:187:h2:cloudflare.com:
-194.27.170.23:443:202:h2:cloudflare.com:
-194.27.74.100:443:189:http/1.1:cloudflare.com:
+80.95.153.94:443:99:http/1.1:cloudflare.com:
+80.95.154.86:443:94:http/1.1:cloudflare.com:
+80.95.158.154:443:100:h2:cloudflare.com:
