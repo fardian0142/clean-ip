@@ -6183,6 +6183,7 @@
 [IP: 45.87.189.201] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=235ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Mohnesee] [Country=Germany] [Provider=webhoster.de AG] [ASN=200548]
 [IP: 46.17.113.50] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=240ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Radom] [Country=Poland] [Provider=WEBDEV Sp. z o.o.] [ASN=51675]
 [IP: 31.193.129.21] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=240ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Maidenhead] [Country=UK] [Provider=Simply Transit] [ASN=AS29550 Team Blue Carrier Limited]
+[IP: 80.95.158.154] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=244ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany] [Provider=Link11 GmbH] [ASN=AS34309 Link11 GmbH]
 [IP: 89.33.30.142] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=245ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Drunen] [Country=Netherlands] [Provider=Fiber Operator B.V.] [ASN=AS207375 Fiber Operator B.V.]
 [IP: 45.133.9.88] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=245ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Gifhorn] [Country=Germany] [Provider=Bieber IT GmbH] [ASN=AS216188 Bieber IT GmbH]
 [IP: 31.7.2.162] [PORT: 443] [SCORE=18] [TCP=100ms] [TTFB=247ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hengelo] [Country=Netherlands] [Provider=Previder B.V.] [ASN=20847]
@@ -9420,4 +9421,3 @@
 [IP: 45.156.87.168] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=242ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=TechTies] [ASN=AS197170 TechTies Inc.]
 [IP: 5.134.14.59] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=245ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 5.134.14.237] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=249ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
-[IP: 5.134.14.152] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=253ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Worcester] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
