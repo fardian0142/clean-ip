@@ -6961,6 +6961,7 @@
 [IP: 91.142.254.84] [PORT: 443] [SCORE=18] [TCP=112ms] [TTFB=226ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Zwolle] [Country=Netherlands] [Provider=Signet B.V.] [ASN=20857]
 [IP: 91.142.254.112] [PORT: 443] [SCORE=18] [TCP=112ms] [TTFB=227ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Zwolle] [Country=Netherlands] [Provider=Signet B.V.] [ASN=20857]
 [IP: 77.95.37.35] [PORT: 8443] [SCORE=18] [TCP=112ms] [TTFB=232ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Newcastle upon Tyne] [Country=UK] [Provider=Wildcard UK Ltd.] [ASN=34119]
+[IP: 85.222.226.8] [PORT: 443] [SCORE=18] [TCP=112ms] [TTFB=233ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [DOMAIN=.] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Signet B.V.] [ASN=AS35470 Signet B.V.]
 [IP: 46.22.159.207] [PORT: 443] [SCORE=18] [TCP=112ms] [TTFB=235ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Kaltenkirchen] [Country=Germany] [Provider=TNG Stadtnetz GmbH] [ASN=AS13101 TNG Stadtnetz GmbH]
 [IP: 91.142.254.111] [PORT: 443] [SCORE=18] [TCP=112ms] [TTFB=238ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Zwolle] [Country=Netherlands] [Provider=Signet B.V.] [ASN=20857]
 [IP: 91.142.254.126] [PORT: 8443] [SCORE=18] [TCP=112ms] [TTFB=238ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Zwolle] [Country=Netherlands] [Provider=Signet B.V.] [ASN=20857]
@@ -9410,5 +9411,3 @@
 [IP: 5.134.10.44] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.8.3] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=290ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.9.213] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=291ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=AS34282 Team Blue Carrier Limited]
-[IP: 80.88.204.150] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=291ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Canterbury] [Country=UK] [Provider=Orbital Net] [ASN=AS24916 Orbital Net Ltd]
-[IP: 5.134.10.238] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=292ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
