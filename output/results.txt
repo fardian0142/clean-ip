@@ -1,96 +1,24 @@
-80.246.202.111|443|200|351|h2|1.0|0|cloudflare|Netherlands|Signet B.V.
-80.246.203.36|443|500|560|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V.
-80.246.204.101|443|200|676|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.77|443|200|481|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.1|443|200|347|h2|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.3|443|200|350|h2|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.2|443|200|345|h2|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.57|443|302|742|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.0|443|200|343|h2|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.119|443|302|810|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.177|443|200|481|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.205.3|443|302|663|http/1.1|1.0|0|cloudflare|Netherlands|SIGNETNL
-80.246.204.165|443|200|348|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.204.117|443|400|876|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V. Son
-80.246.205.82|443|302|412|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V.
-80.246.205.211|443|302|587|http/1.1|1.0|0|cloudflare|Netherlands|Signet B.V.
-91.234.38.2|8443|200|429|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.4|8443|400|799|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|443|200|637|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|8443|400|428|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|2053|404|441|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|2083|400|418|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|2087|400|429|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.85|2096|404|453|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.93|2096|403|537|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.50|443|503|409|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.50|2083|503|419|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|443|404|418|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|8443|404|418|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|2053|404|410|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|2083|404|422|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|2087|404|433|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.42|2096|404|418|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.34|443|400|867|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.34|2087|403|551|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.67|80|404|328|http|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.67|443|404|425|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.61|80|404|311|http|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.61|443|404|426|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.82|2096|404|437|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.51|443|200|1020|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.49|443|200|1030|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.100|2096|404|419|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.83|2087|200|630|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.60|443|421|587|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.72|2087|404|425|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.72|2096|404|420|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.88|2083|403|597|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.88|2087|403|686|h2|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.234.38.92|443|200|438|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.6|443|401|411|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-91.234.38.28|443|404|643|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co (Ltd)
-46.226.122.16|443|400|563|h2|1.0|0|cloudflare|Russia|LLC Net Solutions
-91.234.38.33|443|301|413|http/1.1|1.0|0|cloudflare|Iran|Web Dadeh Paydar Co
-91.92.204.10|443|200|607|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.132|443|404|655|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.205.85|443|404|454|h2|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.37|443|200|523|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.173|8443|200|924|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.138|443|403|535|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.60|8443|200|585|h2|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.204.233|443|503|410|h2|1.0|0|cloudflare|Iran|TIC
-91.92.204.233|8443|200|509|h2|1.0|0|cloudflare|Iran|TIC
-91.92.205.72|443|404|453|h2|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|80|200|440|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|443|200|1085|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|8080|200|439|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|8443|200|1067|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2052|200|404|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2053|200|733|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2083|200|1109|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2087|200|1171|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2095|200|441|http|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.34|2096|200|1065|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.205.249|443|200|561|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.179|443|200|678|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.205.181|443|200|542|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.206.53|443|301|423|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.4|8443|404|427|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.155|443|200|950|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.151|8443|200|510|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.104|443|200|663|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.114|8443|200|628|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.205|443|200|574|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.216|443|200|996|http/1.1|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.92.207.144|443|503|400|h2|1.0|0|cloudflare|Iran|Iran Telecommunication Co. PJS
-91.209.180.3|443|403|627|http/1.1|1.0|0|cloudflare|Poland|VB LEASING S.A.
-91.209.180.5|443|301|386|http/1.1|1.0|0|cloudflare|Poland|VB LEASING S.A.
-91.209.180.15|443|302|313|http/1.1|1.0|0|cloudflare|Poland|VB LEASING S.A.
-91.209.180.31|443|200|767|http/1.1|1.0|0|cloudflare|Poland|VB LEASING S.A.
-81.30.64.3|443|200|1974|http/1.1|0.5|0|cloudflare|Netherlands|F2X Operator B.V.
-81.30.64.70|443|200|1041|http/1.1|1.0|0|cloudflare|Netherlands|Fiber Svc. B.V.
-81.30.64.92|443|200|1049|http/1.1|1.0|0|cloudflare|Netherlands|Fiber Svc. B.V.
-81.30.64.105|443|200|1016|http/1.1|1.0|0|cloudflare|Netherlands|Fiber Svc. B.V.
-81.30.64.151|443|500|487|http/1.1|1.0|0|cloudflare|Netherlands|Fiber Svc. B.V.
-81.30.64.133|443|200|1022|http/1.1|1.0|0|cloudflare|Netherlands|Fiber Svc. B.V.
+74.119.94.9|443|200|215|http/1.1|1.0|0|cloudflare|Canada|ViaNet Net Solutions
+74.119.94.46|443|200|140|http/1.1|1.0|0|cloudflare|Canada|ViaNet Net Solutions
+67.226.190.144|443|200|86|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.144|8443|200|75|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.37|443|200|50|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.51|443|302|85|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.42|443|302|77|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.43|443|301|57|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.50|443|302|110|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.41|443|301|66|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.143|443|302|157|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.135|443|200|83|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.202|443|200|272|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.203|443|200|138|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.201|443|200|109|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.205|443|200|139|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.206|443|200|295|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.207|443|200|264|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.210|443|503|159|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.211|443|503|140|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.212|443|503|118|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.213|443|503|119|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.214|443|200|124|http/1.1|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
+67.226.190.233|443|200|58|h2|1.0|0|cloudflare|Canada|Hut 8 Mining Corp.
