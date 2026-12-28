@@ -1496,7 +1496,6 @@
 [IP: 77.93.152.164] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=88ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Kansas City] [Country=USA] [Provider=Database Mart LLC] [ASN=AS401479 Database Mart LLC]
 [IP: 23.140.96.65] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=88ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Coeur d'Alene] [Country=USA] [Provider=IonSwitch NW, LLC] [ASN=AS964 IonSwitch NW, LLC]
 [IP: 64.29.145.204] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=90ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Waterloo] [Country=Canada] [Provider=Internet Names Business] [ASN=AS30447 Internet Names For Business Inc.]
-[IP: 52.129.35.11] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=93ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cambridge] [Country=Canada] [Provider=Amazon.com] [ASN=AS16509 Amazon.com, Inc.]
 [IP: 23.141.88.3] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=98ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Richmond] [Country=USA] [Provider=BGP NETWORKS LLC] [ASN=AS61228 BGP NETWORKS LLC]
 [IP: 72.251.8.9] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=153ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cambridge] [Country=Canada] [Provider=OVH SAS] [ASN=16276]
 [IP: 23.146.144.3] [PORT: 443] [SCORE=19] [TCP=48ms] [TTFB=161ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Philadelphia] [Country=USA] [Provider=Hop One Networks LLC] [ASN=AS397391 Hop One Networks LLC]
@@ -9413,3 +9412,4 @@
 [IP: 45.140.203.154] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=240ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 5.134.13.251] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=246ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.10.134] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=247ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
+[IP: 52.129.35.11] [PORT: 443] [SCORE=17] [TCP=71ms] [TTFB=195ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Cambridge] [Country=Canada] [Provider=Amazon.com] [ASN=AS16509 Amazon.com, Inc.]
