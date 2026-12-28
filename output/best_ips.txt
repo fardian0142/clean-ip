@@ -6552,6 +6552,7 @@
 [IP: 85.255.1.45] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=280ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Prague] [Country=Czechia] [Provider=INTERNET CZ, a.s.] [ASN=AS24806 INTERNET CZ, a.s.]
 [IP: 85.232.241.218] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=282ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=EcoSerwers1] [ASN=AS57367 Atman Sp. z o.o.]
 [IP: 85.255.1.136] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=282ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Prague] [Country=Czechia] [Provider=INTERNET CZ, a.s.] [ASN=AS24806 INTERNET CZ, a.s.]
+[IP: 78.88.31.1] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=285ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izabelin] [Country=Poland] [Provider=VECTRA S.A.] [ASN=29314]
 [IP: 46.163.100.13] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=285ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Koln] [Country=Germany] [Provider=PlusServer GmbH] [ASN=61157]
 [IP: 45.157.197.182] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=285ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Bressuire] [Country=France] [Provider=HTsense SASU] [ASN=204145]
 [IP: 85.232.249.98] [PORT: 443] [SCORE=18] [TCP=99ms] [TTFB=286ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warsaw] [Country=Poland] [Provider=ATMAN] [ASN=AS15694 Atman Sp. z o.o.]
@@ -9409,4 +9410,3 @@
 [IP: 5.134.10.188] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=262ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
 [IP: 45.156.87.30] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=263ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=TechTies] [ASN=AS197170 TechTies Inc.]
 [IP: 5.134.11.34] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=263ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
-[IP: 5.134.14.106] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=263ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=AS34282 Team Blue Carrier Limited]
