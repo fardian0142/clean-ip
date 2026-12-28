@@ -8857,6 +8857,7 @@
 [IP: 5.134.13.214] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=253ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK]
 [IP: 5.134.10.151] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=254ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Worcester] [Country=UK]
 [IP: 5.134.13.230] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=254ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK]
+[IP: 188.125.174.240] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=255ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Karabağlar] [Country=Turkey] [Provider=WIFIBER ( URLA )]
 [IP: 45.12.192.61] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=256ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Magdeburg] [Country=Germany] [Provider=OVGU] [ASN=AS680 Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.]
 [IP: 5.134.9.215] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 45.140.200.121] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
@@ -9414,4 +9415,3 @@
 [IP: 45.139.164.90] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hardenberg] [Country=Netherlands] [Provider=Qonnected B.V.] [ASN=200023]
 [IP: 45.140.202.190] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=AS51167 Contabo GmbH]
 [IP: 45.140.201.78] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
-[IP: 45.140.202.62] [PORT: 443] [SCORE=18] [TCP=156ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=AS51167 Contabo GmbH]
