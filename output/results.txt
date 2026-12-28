@@ -1,23 +1,31 @@
-43.225.60.215|443|500|605|h2|1.0|0|cloudflare|Australia|Launtel
-185.57.164.24|443|302|961|http/1.1|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.38|443|200|393|http/1.1|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.121|443|302|1602|http/1.1|0.5|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.135|443|503|1072|http/1.1|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.151|443|200|828|http/1.1|0.5|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.17|443|302|1098|http/1.1|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.123|443|302|765|http/1.1|0.5|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.48|443|200|888|h2|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.164.164|443|302|1141|h2|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-185.57.166.43|443|200|978|http/1.1|1.0|0|cloudflare|Iran|Asr-e Enteghal-e Dadeha...
-91.223.160.3|443|403|348|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.7|443|503|546|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.9|443|404|259|h2|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.5|443|200|266|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.6|443|200|258|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.18|443|404|274|h2|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.20|443|404|556|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.22|443|404|261|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.23|443|404|547|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.30|443|404|272|h2|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.31|443|404|586|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
-91.223.160.252|443|302|348|http/1.1|1.0|0|cloudflare|Poland|MEDIA-PRESS.TV S.A.
+138.21.47.12|443|403|289|http/1.1|1.0|0|cloudflare|France|Google LLC
+62.122.213.70|443|200|394|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.70|8080|400|338|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.96|443|502|312|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.96|8080|400|312|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.24|443|200|631|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.24|8080|400|315|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.91|443|404|323|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.50|8080|400|339|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.55|443|200|387|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.10|443|302|413|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.14|443|200|635|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.101|443|200|463|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.54|443|200|621|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.124|443|200|324|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.37|443|404|319|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.51|8080|400|317|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.148|443|200|824|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.148|8080|400|333|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.138|443|200|345|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.249|80|301|241|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.249|443|404|321|h2|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.242|8443|401|314|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.183|8080|400|315|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.250|443|200|316|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.253|443|403|446|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.243|443|302|318|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.243|8080|400|316|http|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.199|443|200|617|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.234|443|200|574|http/1.1|1.0|0|cloudflare|Russia|RS-Media
+62.122.213.212|443|200|625|http/1.1|1.0|0|cloudflare|Russia|RS-Media
