@@ -9347,6 +9347,7 @@
 [IP: 93.157.96.158] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=275ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Poznan] [Country=Poland] [Provider=Cyber_Folks S.A.] [ASN=AS34360 Cyber_Folks S.A.]
 [IP: 45.81.7.199] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 5.252.96.124] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=279ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=VOYAR VERIMERKEZI TEKNOLOJILERI...] [ASN=219450]
+[IP: 45.91.159.143] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=282ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Nuremberg] [Country=Germany] [Provider=SOPRADO GmbH] [ASN=20546]
 [IP: 5.252.96.163] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=283ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=VOYAR VERIMERKEZI TEKNOLOJILERI...] [ASN=219450]
 [IP: 89.31.56.73] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=283ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=NewVM B.V.] [ASN=AS201401 NewVM B.V.]
 [IP: 78.135.108.202] [PORT: 443] [SCORE=18] [TCP=150ms] [TTFB=284ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=PremierDC Veri Merkezi...] [ASN=AS42910 PremierDC Veri Merkezi Anonim Sirketi]
@@ -9402,4 +9403,3 @@
 [IP: 81.17.209.140] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=241ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Berlin] [Country=Germany] [Provider=mpex GmbH] [ASN=AS35833 mpex GmbH]
 [IP: 81.17.208.164] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=242ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Berlin] [Country=Germany] [Provider=mpex GmbH] [ASN=AS35833 mpex GmbH]
 [IP: 5.134.11.57] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=243ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
-[IP: 5.134.10.21] [PORT: 443] [SCORE=18] [TCP=151ms] [TTFB=244ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=34282]
