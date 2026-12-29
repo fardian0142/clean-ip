@@ -9407,3 +9407,4 @@
 [IP: 5.134.10.94] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=207ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.9.238] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=209ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.12.50] [PORT: 443] [SCORE=18] [TCP=154ms] [TTFB=209ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
+[IP: 37.98.222.4] [PORT: 443] [SCORE=16] [TCP=154ms] [TTFB=345ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Poznan] [Country=Poland] [Provider=Polkomtel Sp. z o.o.] [ASN=8374]
