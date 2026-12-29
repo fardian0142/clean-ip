@@ -1,96 +1,41 @@
-93.93.104.8|443|400|855|http/1.1|1.0|0|cloudflare|Turkey|Vodafone Net Iletisim...
-93.93.105.12|443|200|390|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.35|443|302|473|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.50|443|200|386|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.104.26|443|302|693|http/1.1|1.0|0|cloudflare|Turkey|Vodafone Net Iletisim...
-93.93.105.91|443|404|391|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.92|80|404|285|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.92|443|503|386|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.104.42|443|200|736|h2|1.0|0|cloudflare|Turkey|Vodafone Net Iletisim...
-93.93.105.106|443|200|437|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.3|80|404|300|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.3|443|404|390|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.3|8443|404|382|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.7|2083|200|938|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.7|2087|200|1085|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.23|443|200|398|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.13|443|403|390|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.30|443|301|411|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.24|80|404|294|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.24|443|404|391|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.25|443|200|381|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.22|443|403|387|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.26|443|404|403|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.33|443|200|616|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.49|443|303|426|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.41|443|403|382|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.55|443|200|413|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.61|443|303|425|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.71|443|404|390|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.89|443|200|406|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.96|443|404|395|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.98|80|404|294|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.98|443|503|405|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.225|443|200|388|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.100|443|301|393|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.101|443|404|402|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.104|443|503|389|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.107|443|404|791|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.113|443|404|588|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.115|443|200|411|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.118|443|404|1080|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.119|443|200|393|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.134|443|404|591|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.138|443|404|594|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.144|443|403|524|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.164|443|302|389|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.190|443|301|391|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.202|443|200|612|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.187|443|200|384|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.219|443|303|394|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.204|443|200|480|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.229|80|301|285|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.229|443|404|390|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.208|443|200|767|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.232|443|301|384|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.242|80|404|292|http|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.242|443|404|383|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.253|443|303|392|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.105.235|443|307|408|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.106.5|443|303|453|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.107.5|443|303|449|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.107.45|443|200|435|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.107.66|443|200|882|h2|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.107.50|443|301|850|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-93.93.107.110|443|303|916|http/1.1|1.0|0|cloudflare|Turkey|Karel Iletisim Hizmetleri A.S.
-45.153.82.209|443|200|412|http/1.1|1.0|0|cloudflare|Germany|Inter.link GmbH
-45.153.82.217|443|200|401|http/1.1|1.0|0|cloudflare|Austria|Inter.link GmbH
-45.153.83.113|443|301|478|h2|1.0|0|cloudflare|Germany|Inter.link GmbH
-45.67.253.35|443|403|692|http/1.1|1.0|0|cloudflare|France|VA TELECOM SAS
-45.67.255.25|443|403|742|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.31|443|403|728|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.34|443|403|657|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.35|443|403|633|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.36|443|403|642|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.37|443|403|626|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.38|443|403|691|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.47|443|403|610|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.49|443|403|654|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.58|443|403|450|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.81|443|403|685|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.83|443|403|648|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.85|443|403|647|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.87|443|403|608|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.226|443|200|468|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.228|443|200|472|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.227|443|200|466|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.229|443|200|488|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.230|443|200|466|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.231|443|200|466|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.233|443|200|465|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.234|443|200|458|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.232|443|200|471|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.248|443|403|646|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-45.67.255.250|443|403|627|http/1.1|1.0|0|cloudflare|France|Luxnetwork S.A.
-60.242.5.177|443|200|468|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-60.242.5.196|8443|200|906|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+23.168.248.201|443|200|206|http/1.1|1.0|0|cloudflare|Canada|Magenta Networks
+31.47.124.237|8443|200|991|http/1.1|1.0|0|cloudflare|Russia|MAGINFO
+109.163.205.79|443|200|749|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.205.79|8443|200|747|h2|1.0|0|cloudflare|France|Transatel SAS
+109.163.205.68|443|200|648|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.205.106|443|200|1110|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.205.135|443|200|638|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.205.84|443|302|605|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.9|443|200|681|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.144|443|308|476|h2|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.145|443|308|498|h2|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.163|443|200|640|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.193|443|200|455|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.202|443|200|645|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.212|443|301|673|h2|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.197|443|200|404|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.206.181|443|302|614|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.22|443|200|543|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.32|443|200|574|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.44|443|200|635|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.50|443|200|660|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.182|443|200|606|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.103|443|200|1217|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.247|443|200|817|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+46.232.212.25|443|200|638|http/1.1|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+109.163.206.255|443|308|631|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.68|8443|403|1018|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.116|443|302|551|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.137|443|302|374|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.167|443|302|380|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+46.232.212.19|80|404|266|http|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.19|443|404|364|h2|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.20|80|301|269|http|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.20|443|404|357|h2|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+109.163.207.240|443|302|349|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.253|443|406|575|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+109.163.207.248|443|200|1279|http/1.1|1.0|0|cloudflare|France|Transatel SAS
+46.232.212.152|443|200|585|http/1.1|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.134|443|302|558|http/1.1|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.150|443|200|557|http/1.1|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
+46.232.212.160|443|200|787|http/1.1|1.0|0|cloudflare|Poland|Krzysztof Musial trading...
