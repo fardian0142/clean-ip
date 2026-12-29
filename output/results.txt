@@ -1,8 +1,136 @@
-109.236.192.250|443|404|188|h2|1.0|0|cloudflare|France|QuantHouse SAS
-109.236.192.249|443|404|180|h2|1.0|0|cloudflare|France|QuantHouse SAS
-109.236.192.248|443|404|190|h2|1.0|0|cloudflare|France|QuantHouse SAS
-60.242.235.10|8443|200|978|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
-14.200.116.38|8443|403|705|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
-14.200.116.174|443|404|578|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
-14.200.117.9|443|400|694|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
-14.200.117.33|443|200|548|http/1.1|1.0|0|cloudflare|Australia|TPG Net Pty
+79.142.77.240|443|200|479|http/1.1|1.0|0|cloudflare|Sweden|AltusHost B.V.
+79.142.77.240|2083|200|699|http/1.1|1.0|0|cloudflare|Sweden|AltusHost B.V.
+79.142.77.240|2087|200|742|http/1.1|1.0|0|cloudflare|Sweden|AltusHost B.V.
+79.142.77.240|2096|200|660|http/1.1|1.0|0|cloudflare|Sweden|AltusHost B.V.
+79.142.79.144|443|400|1164|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.183|443|400|789|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.185|443|400|692|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.190|443|400|873|http/1.1|0.5|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.173|443|400|854|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.202|443|400|820|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.123|443|400|803|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.118|443|400|405|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.119|443|400|656|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.126|443|400|704|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.129|443|400|1070|http/1.1|0.5|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.191|443|400|842|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.158|443|400|422|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.210|443|400|1197|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.212|443|400|713|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.186|443|400|448|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.131|443|400|1162|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.117|443|400|903|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.120|443|400|654|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.155|443|400|529|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.146|443|400|1069|http/1.1|0.5|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.180|443|400|1166|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.172|443|400|746|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.197|443|400|773|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+79.142.79.198|443|400|730|http/1.1|1.0|0|cloudflare|Switzerland|AltusHost B.V.
+72.21.17.21|443|404|113|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.21|8443|401|96|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.2|443|404|98|h2|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.52|443|404|100|h2|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.52|8443|404|282|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.34|443|404|106|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.3|443|404|94|h2|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.22|443|404|91|h2|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.7|443|404|110|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.8|443|404|104|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.41|443|404|376|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.20|443|404|334|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.6|443|404|318|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.1|443|404|319|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.18|443|404|320|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.4|443|404|369|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.40|443|404|374|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.44|443|404|331|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.19|443|404|300|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.23|443|404|379|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.45|443|404|283|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.38|443|404|533|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.28|443|404|321|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.36|443|404|362|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.25|443|404|360|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.5|443|404|372|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.24|443|404|514|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.9|443|404|261|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.39|443|404|289|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.29|443|404|354|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.11|443|404|358|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.50|443|404|291|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.12|443|404|315|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.26|443|404|274|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.35|443|404|243|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.51|443|404|347|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.42|443|404|234|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.43|443|404|276|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.17|443|404|363|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.33|443|404|304|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.37|443|404|287|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.13|443|404|297|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.10|443|404|319|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.27|443|404|365|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.49|443|404|241|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.53|443|404|308|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.54|443|404|246|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.55|443|404|379|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.83|443|404|341|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.67|443|404|265|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.65|443|404|349|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.73|443|404|330|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.88|443|404|328|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.66|443|404|272|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.58|443|404|295|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.72|443|404|351|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.56|443|404|238|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.57|443|404|251|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.76|443|404|236|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.74|443|404|278|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.70|443|404|343|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.75|443|404|268|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.81|443|404|358|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.60|443|404|337|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.91|443|404|313|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.86|443|404|255|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.86|2083|401|293|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.68|443|404|253|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.89|443|404|251|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.92|443|404|306|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.82|443|404|317|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.85|443|404|302|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.69|443|404|249|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.71|443|404|317|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.84|443|404|340|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.59|443|404|332|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.90|443|404|291|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.98|443|404|280|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.87|443|404|361|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.97|443|404|348|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.99|443|404|366|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.100|443|404|258|http/1.1|1.0|0|cloudflare|USA|Whatbox
+72.21.17.101|443|404|276|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.102|443|404|349|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.103|443|404|332|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.107|443|404|352|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.107|8443|404|326|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.105|443|404|330|http/1.1|1.0|0|cloudflare|USA|Whatbox
+72.21.17.104|443|404|343|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.106|443|404|262|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.114|443|404|476|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.108|443|404|359|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+72.21.17.113|443|404|264|http/1.1|1.0|0|cloudflare|Canada|Whatbox
+77.240.146.146|443|200|566|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.147.170|443|404|651|http/1.1|1.0|0|cloudflare|Russia|PJSC "Vimpelcom"
+77.240.149.214|443|400|770|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.151.74|443|200|629|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.151.66|443|403|559|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.152.254|443|200|577|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.153.227|443|302|882|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.153.243|443|302|645|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.153.244|443|302|657|http/1.1|1.0|0|cloudflare|Russia|ITECH
+77.240.154.94|443|302|570|h2|1.0|0|cloudflare|Russia|PJSC "Vimpelcom"
+77.240.154.94|8443|200|563|http/1.1|1.0|0|cloudflare|Russia|PJSC "Vimpelcom"
+77.240.154.98|443|400|835|h2|1.0|0|cloudflare|Russia|PJSC "Vimpelcom"
+77.240.154.162|443|200|846|http/1.1|1.0|0|cloudflare|Russia|PJSC "Vimpelcom"
+77.240.155.170|443|302|571|h2|1.0|0|cloudflare|Russia|ITECH
