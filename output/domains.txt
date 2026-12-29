@@ -9,6 +9,7 @@ alefcarservice.com
 alfamachin.com
 amiraligholian.ir
 api.w.org
+assets.plesk.com
 babynames.ir
 barghlame.com
 bavarholding.ir
@@ -56,6 +57,7 @@ lns3-pool4-052.adsl.user.start.ca
 lpk777.co
 mail.aressai.com
 mail.ircargo.org
+mail.nikgamancharity.org
 mail.radiomoshavere.top
 mail.rohamtp.com
 maps.geosolutionsgroup.com
