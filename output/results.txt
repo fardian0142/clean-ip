@@ -1,114 +1,43 @@
-153.56.138.90|443|200|480|h2|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.90|8443|404|383|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.63|80|404|349|http|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.63|443|404|402|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.78|443|502|445|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.126|443|200|416|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.171|443|404|572|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.148|443|200|422|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.166|443|404|583|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.117|443|404|403|http/1.1|1.0|0|bunny|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.149|443|200|388|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.84|443|403|740|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.142|443|200|382|h2|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.154|80|404|341|http|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.154|443|404|429|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.151|443|200|415|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.172|443|404|478|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.50|443|200|438|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.51|443|200|401|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.48|443|302|415|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.49|443|403|410|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.101|443|404|503|h2|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.129|443|403|447|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.110|443|421|392|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-153.56.138.254|443|302|414|http/1.1|1.0|0|cloudflare|Turkey|ICT BULUT BILISIM A.S.
-45.81.73.178|443|200|395|http/1.1|1.0|0|cloudflare|UK|Community Fibre Ltd.
-45.81.74.40|443|200|351|h2|1.0|0|cloudflare|UK|Community Fibre Ltd.
-45.81.74.101|443|200|344|http/1.1|1.0|0|cloudflare|UK|Community Fibre Ltd.
-45.81.74.198|443|500|472|http/1.1|1.0|0|cloudflare|UK|Community Fibre Ltd.
-185.248.32.2|443|302|427|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.12|443|302|406|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.13|443|200|423|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.16|80|301|291|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.16|443|404|403|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.87|443|301|481|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.85|443|404|406|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.31|80|301|314|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.31|443|404|401|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.59|443|200|421|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.48|443|404|429|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.149|80|301|335|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.149|443|404|450|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.38|443|200|808|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.147|443|200|404|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.61|443|200|395|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.150|443|200|808|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.34|443|302|408|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.144|443|200|522|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.167|443|200|659|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.165|443|404|465|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.165|2096|404|442|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.226|443|200|410|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.236|443|200|404|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.91|80|301|299|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.91|443|404|456|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.112|80|404|352|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.112|443|404|401|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.83|443|301|442|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.55|443|403|385|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.97|443|421|414|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.24|80|404|343|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.24|443|503|430|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.52|443|404|417|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.238|443|302|437|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.64|443|302|501|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.47|443|404|382|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.207|80|301|299|http|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.207|443|404|410|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.169|443|404|381|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.169|2096|404|417|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.171|443|307|414|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.176|443|404|393|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.203|8443|302|522|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.216|443|400|1010|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.216|8443|303|470|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.233|443|302|414|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.209|443|302|477|http/1.1|1.0|0|cloudflare|Iran|Insightometrics B.V.
-185.248.32.231|443|503|502|h2|1.0|0|cloudflare|Iran|Insightometrics B.V.
-23.81.23.163|443|302|154|http/1.1|1.0|0|cloudflare|USA|Leaseweb USA
-23.81.23.163|2083|200|491|http/1.1|1.0|0|cloudflare|USA|Leaseweb USA
-23.81.23.163|2087|200|468|http/1.1|1.0|0|cloudflare|USA|Leaseweb USA
-23.81.23.163|2096|200|463|http/1.1|1.0|0|cloudflare|USA|Leaseweb USA
-185.206.71.8|443|200|617|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.6|443|200|653|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.39|443|200|629|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.55|443|200|695|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.61|443|200|673|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.69|443|200|659|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.85|443|200|674|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.95|443|200|635|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.88|443|200|717|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.160|443|200|563|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.150|443|200|568|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.114|443|200|571|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.118|443|200|576|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.120|443|200|615|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.107|443|200|651|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.163|443|200|580|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.137|443|200|682|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.147|443|200|679|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.168|443|200|573|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.175|443|200|635|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.170|443|200|783|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.189|443|200|366|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.189|8443|404|360|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.197|443|200|587|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.207|443|200|589|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.241|443|200|570|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.248|443|200|556|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.237|443|200|685|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.247|443|200|662|http/1.1|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-185.206.71.103|443|200|592|h2|1.0|0|cloudflare|Turkey|LIFECELL DIGITAL LTD
-185.206.71.176|443|200|554|h2|1.0|0|cloudflare|Türkiye|Lifecell Digital LTD
-74.122.209.162|8443|200|552|http/1.1|1.0|0|cloudflare|Canada|Hybrid Wireless
+37.114.21.36|443|200|796|http/1.1|1.0|0|cloudflare|Russia|Telecom-MK provider
+37.114.24.124|443|200|380|h2|1.0|0|cloudflare|Russia|Telecom-MK provider
+37.114.30.100|443|404|400|h2|1.0|0|cloudflare|Russia|Telecom-MK provider
+37.114.30.106|443|200|487|h2|1.0|0|cloudflare|Russia|Telecom-MK provider
+46.243.206.39|443|403|370|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.14|443|403|378|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.35|443|403|398|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.7|443|403|385|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.5|443|403|375|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.43|443|403|373|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.6|443|403|373|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.24|443|403|412|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.11|443|403|405|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.10|443|403|376|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.13|443|403|390|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.18|443|403|403|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.42|443|403|390|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.44|443|403|394|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.45|443|403|380|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.4|443|403|376|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.27|443|403|403|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.2|443|403|391|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.29|443|403|396|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.3|443|403|389|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.34|443|403|400|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.41|443|403|417|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.8|443|403|393|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.21|443|403|399|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.26|443|403|406|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.9|443|403|386|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.40|443|403|378|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.19|443|403|386|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.23|443|403|391|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.28|443|403|419|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.12|443|403|385|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.37|443|403|464|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.36|443|403|376|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.22|443|403|404|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.20|443|403|387|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.30|443|403|388|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.38|443|403|382|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.25|443|403|376|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
+46.243.206.46|443|403|387|http/1.1|1.0|0|cloudflare|Russia|"Cloud Technologies" LLC...
