@@ -2953,7 +2953,6 @@
 [IP: 5.134.14.24] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=177ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
 [IP: 5.134.14.2] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=180ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 5.134.14.80] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=182ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.]
-[IP: 5.134.14.51] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=183ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 5.134.14.22] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=183ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 5.134.14.241] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=184ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=GB] [Provider=AS34282 Team Blue Carrier Ltd.]
 [IP: 5.134.14.88] [PORT: 443] [SCORE=19] [TCP=161ms] [TTFB=184ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK]
@@ -9401,3 +9400,4 @@
 [IP: 5.134.12.112] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=299ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
 [IP: 78.135.108.195] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=299ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=PremierDC Veri Merkezi...] [ASN=AS42910 PremierDC Veri Merkezi Anonim Sirketi]
 [IP: 5.253.85.221] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=299ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Springfield] [Country=USA] [Provider=Webhosting FSI LLC] [ASN=AS215225 Webhosting FSI LLC]
+[IP: 83.98.165.166] [PORT: 443] [SCORE=18] [TCP=172ms] [TTFB=230ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Stockholm] [Country=Sweden] [Provider=Ilia Baikov] [ASN=41745]
