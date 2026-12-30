@@ -6712,6 +6712,7 @@
 [IP: 109.69.187.157] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=288ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Chasseneuil-du-Poitou] [Country=France] [Provider=Datacampus SAS] [ASN=AS50446 Datacampus SAS]
 [IP: 89.126.225.135] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Netrouting B.V.] [ASN=6206]
 [IP: 89.126.225.147] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=289ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Netrouting B.V.] [ASN=AS6206 Netrouting B.V.]
+[IP: 62.102.238.163] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=291ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Adista SAS] [ASN=AS16347 ADISTA SAS]
 [IP: 5.104.84.164] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=292ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Tokyo] [Country=Japan] [Provider=Contabo Asia Private Ltd.] [ASN=141995]
 [IP: 85.255.5.107] [PORT: 443] [SCORE=18] [TCP=95ms] [TTFB=293ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Prague] [Country=Czechia] [Provider=INTERNET CZ, a.s.] [ASN=24806]
 [IP: 85.255.2.21] [PORT: 8443] [SCORE=18] [TCP=95ms] [TTFB=293ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Prague] [Country=Czechia] [Provider=INTERNET CZ, a.s.] [ASN=AS24806 INTERNET CZ, a.s.]
@@ -9402,4 +9403,3 @@
 [IP: 87.239.9.27] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Uden] [Country=Netherlands] [Provider=Intention B.V.] [ASN=207647]
 [IP: 87.239.9.30] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Boekel] [Country=Netherlands] [Provider=Intention Net] [ASN=AS207647 Intention B.V.]
 [IP: 5.134.13.65] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=278ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=London] [Country=UK] [Provider=Team Blue Carrier Ltd.]
-[IP: 5.134.11.50] [PORT: 443] [SCORE=18] [TCP=148ms] [TTFB=279ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Hemel Hempstead] [Country=UK] [Provider=UKDedicated] [ASN=AS34282 Team Blue Carrier Limited]
