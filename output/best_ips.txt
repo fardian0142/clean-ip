@@ -9297,6 +9297,7 @@
 [IP: 45.133.36.22] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=KEYUBU Net ve...] [ASN=210538]
 [IP: 5.253.235.181] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=AS51167 Contabo GmbH]
 [IP: 91.199.204.186] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=296ms] [PROTO=h2] [REL=1.0] [CDN=bunny] [TYPE=HTTPS] [SNI=bunny.net] [City=Istanbul] [Country=Turkey] [Provider=Flex TR Information...] [ASN=AS57419 FLEX TR Bilisim Sanayi Ticaret Ltd. Sti.]
+[IP: 95.111.142.190] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=297ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Thales Cloud Securise SAS] [ASN=AS203532 Thales Cloud Securise SAS]
 [IP: 185.136.206.236] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=DEHOST INTERNET VE...] [ASN=47516]
 [IP: 78.41.55.73] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Marseille] [Country=France] [Provider=Optima Concept Sarl] [ASN=AS209966 OPTIMA CONCEPT SARL]
 [IP: 45.85.132.63] [PORT: 443] [SCORE=18] [TCP=134ms] [TTFB=300ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Eurofiber France SAS] [ASN=AS200780 Eurofiber France SAS]
@@ -9412,4 +9413,3 @@
 [IP: 109.70.73.207] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=276ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=LeaseWeb Netherlands B.V.] [ASN=60781]
 [IP: 45.67.221.133] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=276ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 45.67.221.167] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=276ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
-[IP: 188.132.199.181] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=277ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Osmangazi] [Country=Turkey] [Provider=Pentech Bilisim Teknolojileri...] [ASN=48678]
