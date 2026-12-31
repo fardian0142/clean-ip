@@ -7,7 +7,6 @@
 82-197-69-168.static.partvps.net
 82-197-70-153.static.partvps.net
 a.link
-a.top
 aaashi.b-cdn.net
 aaashi.com
 about.gitea.com
@@ -31,6 +30,7 @@ almalinux.org
 alternative.me
 amankan.link
 amim.vn
+amsakib.com
 ancientcrops.com
 angkasa.galaxy77raya.com
 annettetour.com
@@ -51,7 +51,6 @@ app2.stg.samimetrics.com
 applula.com
 appnova.cl
 apps.apple.com
-appwowwow.com
 ark.zgr.sg
 assets.teepublic.com
 ayo.ke
@@ -65,7 +64,6 @@ biru.co.id
 bit.ly
 blog.laravel.com
 blog.lenterabaja.id
-blogspot.com
 booking.ancfreight.com
 boot.fail
 box.maildhc.com
@@ -75,8 +73,6 @@ bsautomotriz.com
 bugs.debian.org
 bugs.launchpad.net
 button.red
-buttoneddowndisco.com
-c.constructor.name
 caprover.com
 casamonumento.com
 cda.gov.ph
@@ -91,6 +87,7 @@ cdn.utmify.com.br
 cdna.artstation.com
 cdnb.artstation.com
 cdnjs.cloudflare.com
+centenial.argenhost.com
 chadlabs.io
 challenges.cloudflare.com
 chart.group
@@ -138,6 +135,7 @@ dominio.com
 downtown-hotels.com
 dungshoplq.com
 e.info
+e.kazangmu.ru
 easypanel.io
 efmoviess.blogspot.com
 efvoice.com
@@ -395,7 +393,6 @@ httpd.apache.org
 i.ibb.co
 i.imgur.com
 i.pravatar.cc
-i.top
 i.ytimg.com
 id.linkedin.com
 ig.me
@@ -423,7 +420,6 @@ kita2.semuajpbos6.mom
 kotexi.com
 kumdy.com
 kutatownhouse.com
-l.constructor.name
 laracasts.com
 laravel-news.com
 laravel.com
@@ -482,12 +478,12 @@ mail1.techinfoemails.com
 mailinabox.email
 maps.googleapis.com
 maxcdn.bootstrapcdn.com
+maxst.icons8.com
 md2tech.com.br
 me.com
 model1.ai
 mretail.maxapex.net
 muangthaibook.servicedns.xyz
-n.constructor.name
 n.ee
 n8n.io
 naiklevel.me
@@ -518,14 +514,12 @@ pinterest.com
 placehold.co
 play.google.com
 plomogo.com
-poincianamedia.com
 poste.io
 prototype.enche.com
 pstoto99took.com
 qepub.art
 r138.freeimg.site
 rajaduo.raja138duo.com
-rakyat.news
 randomuser.me
 rankmath.com
 rawgit.com
@@ -540,13 +534,11 @@ routerz.com.br
 rps-app.com
 rsms.me
 s.cdpn.io
-s.constructor.name
 s.w.org
 s3-us-west-2.amazonaws.com
 s3.nanonode.systems
 sandbox-payment.fiuu.com
 saygai.com
-saygai.net
 schema.org
 scripts.simpleanalyticscdn.com
 sdhost.la
@@ -557,7 +549,6 @@ server.arcabouco.com
 server.gnexthost.com
 server.mspl9908.com
 server.nyxvirtualsolution.com
-server.rakyat.news
 server.rps-app.com
 server.sklkl.com
 server247.zoponic.net
@@ -578,17 +569,18 @@ srv2.mokuserver.com
 sshr-v2.s3.ap-southeast-1.amazonaws.com
 ssl.p.jwpcdn.com
 staging.alyxmed.com.br
-static.115-159-138-78.kgts.ru
-static.3-129-138-78.kgts.ru
+static.83-159-138-78.kgts.ru
 stats.wp.com
 stylemixthemes.com
 success.show
+support.google.com
 support.plesk.com
 support.sangoma.com
 surfingschoolbali.com
 sv3.joshbali.com
 t.co
 t.here
+t.me
 taivutlh.httlvn.org
 takesly.com
 tampahispanicchamber.com
@@ -774,7 +766,6 @@ vmi2289631.contaboserver.net
 vmi2290645.contaboserver.net
 vmi2304016.contaboserver.net
 vmi2304977.contaboserver.net
-vmi2305060.contaboserver.net
 vmi2306803.contaboserver.net
 vmi2308533.contaboserver.net
 vmi2309280.contaboserver.net
@@ -1139,7 +1130,6 @@ vmi3383414.contaboserver.net
 vmi3386091.contaboserver.net
 vmi3389363.contaboserver.net
 vmi3392480.contaboserver.net
-vmi3392789.contaboserver.net
 vmi3399322.contaboserver.net
 vmi3399352.contaboserver.net
 vmi3403908.contaboserver.net
@@ -1221,7 +1211,6 @@ vmi3569407.contaboserver.net
 vmi3571550.contaboserver.net
 vmi3571977.contaboserver.net
 vmi3573710.contaboserver.net
-vmi3577775.contaboserver.net
 vmi3581545.contaboserver.net
 vmi3581631.contaboserver.net
 vmi3594267.contaboserver.net
@@ -1271,7 +1260,6 @@ vmi3876558.contaboserver.net
 vmi3881764.contaboserver.net
 vmi3883660.contaboserver.net
 vmi3883696.contaboserver.net
-vmi3883824.contaboserver.net
 vmi3883857.contaboserver.net
 vmi3883866.contaboserver.net
 vmi3884288.contaboserver.net
@@ -1308,6 +1296,7 @@ www.almalinux.org
 www.apache.org
 www.appnova.cl
 www.artstation.com
+www.asoquim.com
 www.avicod.com
 www.bohemiancoding.com
 www.centos.org
