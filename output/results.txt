@@ -1,65 +1,51 @@
-85.158.96.153|443|302|628|http/1.1|0.5|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.199|443|200|1527|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.232|443|400|1463|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.230|443|404|1452|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.213|443|200|425|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.231|443|302|416|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.196|443|200|479|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.222|443|200|1102|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.241|443|200|1100|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.245|443|200|830|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.202|443|404|1424|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.97.61|443|200|405|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.140|443|301|675|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.141|443|403|1107|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.98.12|443|200|983|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.210|443|200|1261|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.221|443|404|879|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.217|443|200|1445|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.216|443|200|1396|http/1.1|0.5|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.201|443|404|649|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.220|443|404|913|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.249|443|200|613|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.96.251|443|200|666|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.98.10|443|200|1718|http/1.1|0.5|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.98.17|443|200|1394|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.98.13|443|200|591|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.107|443|404|1407|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.115|443|200|1486|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.118|443|400|660|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.102|443|200|1041|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.122|443|400|1248|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.117|443|200|1464|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.108|443|200|1236|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.121|443|200|1064|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.171|443|403|684|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.99.173|443|403|1119|http/1.1|1.0|0|cloudflare|Türkiye|ING BANK ANONIM SIRKETI
-85.158.100.196|443|200|759|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.222|443|200|953|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.231|443|302|613|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.232|443|400|929|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.241|443|200|1149|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.245|443|200|878|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.248|443|302|881|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.230|443|404|1151|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.141|443|403|727|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.216|443|200|515|http/1.1|0.5|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.217|443|200|1132|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.214|443|200|662|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.220|443|404|964|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.221|443|404|733|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.249|443|200|644|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.100.251|443|200|652|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.101.247|443|200|995|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.102.10|443|200|1846|http/1.1|0.5|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.102.13|443|200|1100|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.102.16|443|200|513|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.117|443|200|925|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.107|443|404|1149|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.119|443|200|1130|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.118|443|400|1084|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.122|443|400|755|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.108|443|200|956|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.121|443|200|1204|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.172|443|403|969|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
-85.158.103.173|443|403|1329|http/1.1|1.0|0|cloudflare|Türkiye|INGBank Servers to Net
+46.20.174.39|443|302|267|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.39|8443|404|276|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.56|443|302|306|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.2|443|302|410|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.34|443|200|412|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.36|443|302|254|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.43|443|404|276|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.49|443|200|276|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.42|443|200|290|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.35|443|200|366|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.46|443|200|266|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.54|443|404|275|h2|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.52|443|302|264|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.50|443|403|339|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.102|443|302|513|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.187|443|200|662|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.198|443|301|402|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.200|443|403|487|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.174.201|443|403|490|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.179|443|200|402|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.1|443|301|665|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.202|443|200|461|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.93|443|302|395|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.98|443|302|399|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.130|443|303|462|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.203|443|302|298|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.114|443|302|400|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+46.20.175.74|8443|200|383|http/1.1|1.0|0|cloudflare|France|ADISTA SAS
+91.90.160.3|443|200|285|http/1.1|1.0|0|cloudflare|Poland|Connecta sp. z o.o.
+46.20.175.233|443|400|673|h2|1.0|0|cloudflare|France|ADISTA SAS
+91.90.160.114|443|200|270|http/1.1|1.0|0|cloudflare|Poland|Connecta sp. z o.o.
+91.90.160.133|443|200|260|http/1.1|1.0|0|cloudflare|Poland|Connecta sp. z o.o.
+91.90.160.132|443|200|268|http/1.1|1.0|0|cloudflare|Poland|Connecta sp. z o.o.
+91.90.160.135|443|200|273|http/1.1|1.0|0|cloudflare|Poland|Connecta sp. z o.o.
+91.224.236.77|443|200|385|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.45|443|303|326|h2|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.45|8443|303|325|h2|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.39|443|301|416|h2|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.236.94|443|302|426|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.236.130|80|404|218|http|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.236.130|443|404|279|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.56|443|200|376|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.80|443|200|388|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.104|8443|200|291|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.126|443|302|934|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.123|443|200|674|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.138|443|400|555|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.196|443|200|291|h2|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.204|443|302|453|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.223|443|302|371|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
+91.224.237.254|443|200|368|http/1.1|1.0|0|cloudflare|Poland|Slawomir Zapart trading...
