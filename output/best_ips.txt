@@ -9413,3 +9413,4 @@
 [IP: 13.60.129.77] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=264ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Stockholm] [Country=Sweden] [Provider=Amazon.com] [ASN=16509]
 [IP: 91.195.158.209] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=271ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rybnik] [Country=Poland] [Provider=Leon Sp. z o.o.] [ASN=AS13000 Leon Sp. z o.o.]
 [IP: 185.194.172.60] [PORT: 443] [SCORE=18] [TCP=137ms] [TTFB=272ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=İzmit] [Country=Turkey] [Provider=Tbtnet Telekom] [ASN=AS206163 TBTNET TELEKOM LTD. STI.]
+[IP: 31.220.79.201] [PORT: 443] [SCORE=18] [TCP=162ms] [TTFB=231ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany]
