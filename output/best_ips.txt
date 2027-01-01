@@ -8671,7 +8671,6 @@
 [IP: 82.192.72.161] [PORT: 443] [SCORE=18] [TCP=114ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=LeaseWeb Netherlands B.V.] [ASN=AS60781 LeaseWeb Netherlands B.V.]
 [IP: 45.133.118.190] [PORT: 443] [SCORE=18] [TCP=114ms] [TTFB=295ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Amsterdam] [Country=Netherlands] [Provider=Hizakura B.V.] [ASN=210429]
 [IP: 45.145.224.77] [PORT: 8443] [SCORE=18] [TCP=114ms] [TTFB=298ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Frankfurt am Main] [Country=Germany] [Provider=Oliver Horscht trading...] [ASN=44486]
-[IP: 37.110.240.11] [PORT: 443] [SCORE=18] [TCP=114ms] [TTFB=299ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Saint Petersburg] [Country=Russia] [Provider=OOO Petrosvyaz] [ASN=50538]
 [IP: 178.255.131.113] [PORT: 443] [SCORE=18] [TCP=115ms] [TTFB=203ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=FR] [Provider=AS29605 Axians Cloud...]
 [IP: 45.10.154.25] [PORT: 443] [SCORE=18] [TCP=115ms] [TTFB=207ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Lauterbourg] [Country=France] [Provider=Contabo GmbH] [ASN=51167]
 [IP: 80.90.154.235] [PORT: 443] [SCORE=18] [TCP=115ms] [TTFB=209ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Euskirchen] [Country=Germany] [Provider=bn t Blatzheim...] [ASN=20886]
@@ -9422,3 +9421,4 @@
 [IP: 5.159.58.15] [PORT: 443] [SCORE=18] [TCP=126ms] [TTFB=255ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Embsen] [Country=Germany] [Provider=TERRALINK] [ASN=AS59507 terralink networks GmbH]
 [IP: 51.75.89.61] [PORT: 443] [SCORE=18] [TCP=126ms] [TTFB=257ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Limburg an der Lahn] [Country=Germany] [Provider=OVH SAS] [ASN=AS16276 OVH SAS]
 [IP: 45.151.251.105] [PORT: 443] [SCORE=18] [TCP=126ms] [TTFB=259ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izmir] [Country=Türkiye] [Provider=Veridyen Bilisim Teknolojileri...] [ASN=AS209853 Veridyen Bilisim Teknolojileri Sanayi ve Ticaret Limited Sirketi]
+[IP: 37.110.245.229] [PORT: 443] [SCORE=16] [TCP=149ms] [TTFB=375ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=St Petersburg] [Country=Russia] [Provider=Petrosvyaz] [ASN=AS50538 OOO "Petrosvyaz"]
