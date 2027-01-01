@@ -1,8 +1,0 @@
-23-233-48-112.cpe.pppoe.ca
-fonts.googleapis.com
-fonts.gstatic.com
-github.com
-nginx.com
-nginx.org
-ns1.net.scalair.fr
-uisp.com
