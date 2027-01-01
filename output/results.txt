@@ -1,15 +1,14 @@
-46.34.134.178|443|302|474|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.138|443|404|302|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.138|8443|403|257|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.142|443|302|377|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.141|443|400|1025|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.140|443|200|370|h2|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.246|443|403|249|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.139|443|403|247|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.98|443|403|247|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-46.34.134.210|443|200|501|http/1.1|1.0|0|cloudflare|Russia|"OBIT"
-94.239.23.144|80|301|135|http|1.0|0|cloudflare|France|Bouygues Telecom ISP
-94.239.23.144|443|404|173|h2|1.0|0|cloudflare|France|Bouygues Telecom ISP
-94.238.239.76|443|307|187|http/1.1|1.0|0|cloudflare|France|Bouygues Telecom ISP
-94.238.239.76|8443|403|185|http/1.1|1.0|0|cloudflare|France|Bouygues Telecom ISP
-94.238.158.118|443|307|366|http/1.1|1.0|0|cloudflare|France|Bouygues Telecom ISP
+79.98.102.158|443|301|696|http/1.1|1.0|0|cloudflare|France|Adista SAS
+79.98.102.182|443|301|696|http/1.1|1.0|0|cloudflare|France|Adista SAS
+91.218.167.11|443|301|407|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+91.218.167.13|443|200|715|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+91.218.167.15|443|200|325|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+91.218.167.17|443|302|401|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+77.87.100.49|443|502|426|http/1.1|1.0|0|cloudflare|Russia|ITT
+91.218.167.126|443|301|425|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+91.218.167.135|443|302|408|http/1.1|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+91.218.167.228|443|200|322|h2|1.0|0|cloudflare|Poland|Wyzsza Szkola Przedsiebiorczosci...
+77.87.100.136|443|200|1852|http/1.1|1.0|0|cloudflare|Russia|ITT
+77.87.100.114|443|200|449|http/1.1|1.0|0|cloudflare|Russia|ITT
+77.87.100.122|443|204|445|http/1.1|1.0|0|cloudflare|Russia|ITT
+77.87.100.237|8443|200|872|http/1.1|1.0|0|cloudflare|Russia|ITT
