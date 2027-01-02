@@ -1,5 +1,11 @@
-150.251.80.41|443|404|210|h2|1.0|0|cloudflare|France|Mistral Compute Holding SAS
-150.251.81.135|80|301|173|http|1.0|0|cloudflare|France|Mistral Compute Holding SAS
-150.251.81.135|443|404|218|http/1.1|1.0|0|cloudflare|France|Mistral Compute Holding SAS
-150.251.81.15|443|404|218|h2|1.0|0|cloudflare|France|Mistral Compute Holding SAS
-150.251.81.129|443|200|268|http/1.1|1.0|0|cloudflare|France|Mistral Compute Holding SAS
+91.205.245.252|8443|403|656|http/1.1|0.5|0|fastly|Poland|Miconet Sp. z o.o.
+23.140.156.2|443|403|73|http/1.1|1.0|0|cloudflare|USA|DD BURR INVESTMENT COMPANY LLC
+23.140.156.1|443|403|72|http/1.1|1.0|0|cloudflare|USA|DD BURR INVESTMENT COMPANY LLC
+14.202.12.18|443|200|360|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.78|443|403|624|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.90|8443|200|396|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.102|8443|200|391|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.98|8443|200|383|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.106|8443|200|388|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.110|8443|302|398|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.
+14.202.12.134|8443|200|406|http/1.1|1.0|0|cloudflare|Australia|AAPT Ltd.

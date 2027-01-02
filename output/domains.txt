@@ -1,9 +1,8 @@
-108-2-44-5.kamensktel.ru
-59-6-44-5.kamensktel.ru
-77-8-44-5.kamensktel.ru
-cpe-109-197-100-66.docsis.tczew.net.pl
-cpe-109-197-101-168.docsis.tczew.net.pl
-cpe-109-197-101-237.docsis.tczew.net.pl
-cpe-109-197-102-232.docsis.tczew.net.pl
-cpe-109-197-103-28.docsis.tczew.net.pl
-www.w3.org
+14-202-12-102.tpgi.com.au
+14-202-12-106.tpgi.com.au
+14-202-12-110.tpgi.com.au
+14-202-12-134.tpgi.com.au
+14-202-12-18.tpgi.com.au
+14-202-12-78.tpgi.com.au
+14-202-12-90.tpgi.com.au
+14-202-12-98.tpgi.com.au
