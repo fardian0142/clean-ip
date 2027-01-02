@@ -1813,6 +1813,7 @@
 [IP: 74.114.22.252] [PORT: 443] [SCORE=19] [TCP=42ms] [TTFB=169ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Rigaud] [Country=Canada] [Provider=Coop de solidarite...] [ASN=AS53820 Coop de solidarite du Suroit-CSUR]
 [IP: 108.160.242.70] [PORT: 8443] [SCORE=19] [TCP=42ms] [TTFB=194ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Toronto] [Country=Canada] [Provider=Rogers Comm. Canada] [ASN=812]
 [IP: 135.19.198.111] [PORT: 443] [SCORE=19] [TCP=43ms] [TTFB=52ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Laval] [Country=Canada] [Provider=Videotron Ltee] [ASN=5769]
+[IP: 23.149.76.1] [PORT: 443] [SCORE=19] [TCP=43ms] [TTFB=56ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Warrenton] [Country=USA] [Provider=Ideatives] [ASN=AS55114 Ideatives Inc]
 [IP: 72.29.254.47] [PORT: 443] [SCORE=19] [TCP=43ms] [TTFB=60ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Calgary] [Country=Canada] [Provider=Shaw Comm.] [ASN=6327]
 [IP: 24.245.235.6] [PORT: 443] [SCORE=19] [TCP=43ms] [TTFB=63ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Brandon] [Country=Canada] [Provider=Westman Comm. Group] [ASN=AS19016 Westman Communications Group]
 [IP: 72.55.190.212] [PORT: 443] [SCORE=19] [TCP=43ms] [TTFB=70ms] [PROTO=http/1.1] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Montreal] [Country=Canada] [Provider=Leaseweb Canada] [ASN=32613]
@@ -9419,4 +9420,3 @@
 [IP: 151.115.190.245] [PORT: 443] [SCORE=18] [TCP=125ms] [TTFB=249ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=SCALEWAY] [ASN=AS12876 Scaleway SAS]
 [IP: 185.248.111.224] [PORT: 443] [SCORE=18] [TCP=125ms] [TTFB=250ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Istanbul] [Country=Turkey] [Provider=KOC SISTEM BILGI...] [ASN=9074]
 [IP: 86.107.252.177] [PORT: 443] [SCORE=18] [TCP=125ms] [TTFB=255ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Paris] [Country=France] [Provider=Linkt SAS] [ASN=AS44407 Linkt SAS]
-[IP: 45.151.251.236] [PORT: 443] [SCORE=18] [TCP=125ms] [TTFB=255ms] [PROTO=h2] [REL=1.0] [CDN=cloudflare] [TYPE=HTTPS] [SNI=cloudflare.com] [City=Izmir] [Country=Turkey] [Provider=Veridyen Bilisim Teknolojileri...] [ASN=209853]
